@@ -93,108 +93,108 @@
 
     <g id="header-section" inkscape:label="Header Box">
       <rect id="header-border" inkscape:label="Header Outer Border"
-            x="14.8" y="2.6" width="100" height="39.8" rx="2.8" ry="2.8"
+            x="14.8" y="2.6" width="100" height="35.4" rx="2.8" ry="2.8"
             fill="none" stroke="#969da2" stroke-width="0.9" />
 
       <g id="header-star-rating" inkscape:label="5-Star Rating Pill">
         <rect id="header-star-pill" inkscape:label="Star Rating Pill Outline"
-              x="91.2" y="4.2" width="22" height="4.5" rx="1.4" ry="1.4"
+              x="91.2" y="3.9" width="22" height="4.2" rx="1.4" ry="1.4"
               fill="none" stroke="#b4d4e8" stroke-width="0.35" />
         <polygon id="header-star-1" inkscape:label="Star 1"
-                 points="94.000,4.600 94.458,5.819 95.759,5.878 94.742,6.691 95.087,7.947 94.000,7.230 92.913,7.947 93.258,6.691 92.241,5.878 93.542,5.819"
+                 points="94.000,4.250 94.458,5.469 95.759,5.528 94.742,6.341 95.087,7.597 94.000,6.880 92.913,7.597 93.258,6.341 92.241,5.528 93.542,5.469"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-2" inkscape:label="Star 2"
-                 points="98.100,4.600 98.558,5.819 99.859,5.878 98.842,6.691 99.187,7.947 98.100,7.230 97.013,7.947 97.358,6.691 96.341,5.878 97.642,5.819"
+                 points="98.100,4.250 98.558,5.469 99.859,5.528 98.842,6.341 99.187,7.597 98.100,6.880 97.013,7.597 97.358,6.341 96.341,5.528 97.642,5.469"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-3" inkscape:label="Star 3"
-                 points="102.200,4.600 102.658,5.819 103.959,5.878 102.942,6.691 103.287,7.947 102.200,7.230 101.113,7.947 101.458,6.691 100.441,5.878 101.742,5.819"
+                 points="102.200,4.250 102.658,5.469 103.959,5.528 102.942,6.341 103.287,7.597 102.200,6.880 101.113,7.597 101.458,6.341 100.441,5.528 101.742,5.469"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-4" inkscape:label="Star 4"
-                 points="106.300,4.600 106.758,5.819 108.059,5.878 107.042,6.691 107.387,7.947 106.300,7.230 105.213,7.947 105.558,6.691 104.541,5.878 105.842,5.819"
+                 points="106.300,4.250 106.758,5.469 108.059,5.528 107.042,6.341 107.387,7.597 106.300,6.880 105.213,7.597 105.558,6.341 104.541,5.528 105.842,5.469"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-5" inkscape:label="Star 5"
-                 points="110.400,4.600 110.858,5.819 112.159,5.878 111.142,6.691 111.487,7.947 110.400,7.230 109.313,7.947 109.658,6.691 108.641,5.878 109.942,5.819"
+                 points="110.400,4.250 110.858,5.469 112.159,5.528 111.142,6.341 111.487,7.597 110.400,6.880 109.313,7.597 109.658,6.341 108.641,5.528 109.942,5.469"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
       </g>
 
       <g id="field-dive-number" inkscape:label="Field: Dive#">
         <text id="label-dive-number" inkscape:label="Label: Dive#"
-              x="17.5" y="13.0"
+              x="17.5" y="10.5"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.8" font-weight="400" fill="#15151a">Dive#</text>
         <rect id="box-dive-number" inkscape:label="Box: Dive#"
-              x="29.8" y="7.2" width="14.5" height="7.8" rx="0.3" ry="0.3"
+              x="29.8" y="5.6" width="14.5" height="7.2" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-date" inkscape:label="Field: Date">
         <text id="label-date" inkscape:label="Label: Date"
-              x="47.6" y="13.0"
+              x="47.6" y="10.5"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.8" font-weight="400" fill="#15151a">Date</text>
         <rect id="box-date" inkscape:label="Box: Date"
-              x="58.2" y="7.2" width="29.8" height="7.8" rx="0.3" ry="0.3"
+              x="58.2" y="5.6" width="29.8" height="7.2" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-rep" inkscape:label="Field: Rep">
         <text id="label-rep" inkscape:label="Label: Rep"
-              x="94.2" y="14.1"
+              x="94.2" y="13.1"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.5" font-weight="400" fill="#15151a">Rep</text>
         <rect id="box-rep" inkscape:label="Box: Rep"
-              x="102.4" y="9.6" width="7.6" height="6.2" rx="0.3" ry="0.3"
+              x="102.4" y="9.0" width="7.6" height="5.6" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-region" inkscape:label="Field: Region">
         <text id="label-region" inkscape:label="Label: Region"
-              x="17.5" y="23.2"
+              x="17.5" y="19.2"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Region</text>
         <line id="line-region" inkscape:label="Line: Region"
-              x1="31.2" y1="23.4" x2="112.4" y2="23.4"
+              x1="31.2" y1="19.4" x2="112.4" y2="19.4"
               stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-center" inkscape:label="Field: Center">
         <text id="label-center" inkscape:label="Label: Center"
-              x="17.5" y="29.1"
+              x="17.5" y="25.0"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Center</text>
         <line id="line-center" inkscape:label="Line: Center"
-              x1="30.8" y1="29.3" x2="63.5" y2="29.3"
+              x1="30.8" y1="25.2" x2="63.5" y2="25.2"
               stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-site" inkscape:label="Field: Site">
         <text id="label-site" inkscape:label="Label: Site"
-              x="65.2" y="29.1"
+              x="65.2" y="25.0"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Site</text>
         <line id="line-site" inkscape:label="Line: Site"
-              x1="73.6" y1="29.3" x2="112.4" y2="29.3"
+              x1="73.6" y1="25.2" x2="112.4" y2="25.2"
               stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-time-in" inkscape:label="Field: Time-in">
         <text id="label-time-in" inkscape:label="Label: Time-in"
-              x="17.5" y="36.8"
+              x="17.5" y="33.2"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Time-in</text>
         <rect id="box-time-in" inkscape:label="Box: Time-in"
-              x="32.2" y="32.0" width="14.5" height="7.2" rx="0.3" ry="0.3"
+              x="32.2" y="28.4" width="14.5" height="7.0" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-out" inkscape:label="Field: Out">
         <text id="label-out" inkscape:label="Label: Out"
-              x="49.5" y="36.8"
+              x="49.5" y="33.2"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Out</text>
         <rect id="box-out" inkscape:label="Box: Out"
-              x="57.6" y="32.0" width="14.0" height="7.2" rx="0.3" ry="0.3"
+              x="57.6" y="28.4" width="14.0" height="7.0" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-duration" inkscape:label="Field: Duration">
         <text id="label-duration" inkscape:label="Label: Duration"
-              x="75.2" y="36.8"
+              x="75.2" y="33.2"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.6" font-weight="400" fill="#15151a">Duration</text>
         <rect id="box-duration" inkscape:label="Box: Duration"
-              x="92.0" y="32.0" width="15.8" height="7.2" rx="0.3" ry="0.3"
+              x="92.0" y="28.4" width="15.8" height="7.0" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
     </g>
@@ -202,198 +202,198 @@
     <g id="side-checklists" inkscape:label="Side Checklists (Style, Features, Gear)">
       <g id="panel-style" inkscape:label="Panel: Style">
         <rect id="panel-style-border" inkscape:label="Style Panel Border"
-              x="13.6" y="46.2" width="19.6" height="36.2" rx="1.6" ry="1.6"
+              x="13.6" y="46.2" width="17.0" height="36.2" rx="1.6" ry="1.6"
               fill="none" stroke="#a4cae0" stroke-width="0.38" />
         <text id="panel-style-label" inkscape:label="Panel Label: Style"
-              transform="translate(32.15, 64.3) rotate(-90)" x="0" y="0" text-anchor="middle"
+              transform="translate(29.65, 64.3) rotate(-90)" x="0" y="0" text-anchor="middle"
               letter-spacing="0.25"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.15" font-weight="400" fill="#a4cae0">Style</text>
         <g id="opt-altitude" inkscape:label="Option: Altitude">
           <rect id="cb-altitude" inkscape:label="Checkbox: Altitude"
-                x="14.9" y="47.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="47.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-altitude" inkscape:label="Label: Altitude"
-                x="18.6" y="49.3"
+                x="18.2" y="49.3"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Altitude</text>
         </g>
         <g id="opt-boat" inkscape:label="Option: Boat">
           <rect id="cb-boat" inkscape:label="Checkbox: Boat"
-                x="14.9" y="51.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="51.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-boat" inkscape:label="Label: Boat"
-                x="18.6" y="53.8"
+                x="18.2" y="53.8"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Boat</text>
         </g>
         <g id="opt-deep" inkscape:label="Option: Deep">
           <rect id="cb-deep" inkscape:label="Checkbox: Deep"
-                x="14.9" y="56.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="56.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-deep" inkscape:label="Label: Deep"
-                x="18.6" y="58.3"
+                x="18.2" y="58.3"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Deep</text>
         </g>
         <g id="opt-fresh" inkscape:label="Option: Fresh">
           <rect id="cb-fresh" inkscape:label="Checkbox: Fresh"
-                x="14.9" y="60.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="60.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-fresh" inkscape:label="Label: Fresh"
-                x="18.6" y="62.8"
+                x="18.2" y="62.8"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Fresh</text>
         </g>
         <g id="opt-night" inkscape:label="Option: Night">
           <rect id="cb-night" inkscape:label="Checkbox: Night"
-                x="14.9" y="65.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="65.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-night" inkscape:label="Label: Night"
-                x="18.6" y="67.3"
+                x="18.2" y="67.3"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Night</text>
         </g>
         <g id="opt-salt" inkscape:label="Option: Salt">
           <rect id="cb-salt" inkscape:label="Checkbox: Salt"
-                x="14.9" y="69.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="69.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-salt" inkscape:label="Label: Salt"
-                x="18.6" y="71.8"
+                x="18.2" y="71.8"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Salt</text>
         </g>
         <g id="opt-shore" inkscape:label="Option: Shore">
           <rect id="cb-shore" inkscape:label="Checkbox: Shore"
-                x="14.9" y="74.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="74.2" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-shore" inkscape:label="Label: Shore"
-                x="18.6" y="76.3"
+                x="18.2" y="76.3"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Shore</text>
         </g>
         <g id="opt-training" inkscape:label="Option: Training">
           <rect id="cb-training" inkscape:label="Checkbox: Training"
-                x="14.9" y="78.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="78.7" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-training" inkscape:label="Label: Training"
-                x="18.6" y="80.8"
+                x="18.2" y="80.8"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Training</text>
         </g>
       </g>
 
       <g id="panel-features" inkscape:label="Panel: Features">
         <rect id="panel-features-border" inkscape:label="Features Panel Border"
-              x="13.6" y="82.6" width="19.6" height="31.7" rx="1.6" ry="1.6"
+              x="13.6" y="82.6" width="17.0" height="31.7" rx="1.6" ry="1.6"
               fill="none" stroke="#a4cae0" stroke-width="0.38" />
         <text id="panel-features-label" inkscape:label="Panel Label: Features"
-              transform="translate(32.15, 98.45) rotate(-90)" x="0" y="0" text-anchor="middle"
+              transform="translate(29.65, 98.45) rotate(-90)" x="0" y="0" text-anchor="middle"
               letter-spacing="0.25"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.15" font-weight="400" fill="#a4cae0">Features</text>
         <g id="opt-cave" inkscape:label="Option: Cave">
           <rect id="cb-cave" inkscape:label="Checkbox: Cave"
-                x="14.9" y="83.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="83.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-cave" inkscape:label="Label: Cave"
-                x="18.6" y="85.7"
+                x="18.2" y="85.7"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Cave</text>
         </g>
         <g id="opt-muck" inkscape:label="Option: Muck">
           <rect id="cb-muck" inkscape:label="Checkbox: Muck"
-                x="14.9" y="88.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="88.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-muck" inkscape:label="Label: Muck"
-                x="18.6" y="90.2"
+                x="18.2" y="90.2"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Muck</text>
         </g>
         <g id="opt-reef" inkscape:label="Option: Reef">
           <rect id="cb-reef" inkscape:label="Checkbox: Reef"
-                x="14.9" y="92.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="92.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-reef" inkscape:label="Label: Reef"
-                x="18.6" y="94.7"
+                x="18.2" y="94.7"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Reef</text>
         </g>
         <g id="opt-rock" inkscape:label="Option: Rock">
           <rect id="cb-rock" inkscape:label="Checkbox: Rock"
-                x="14.9" y="97.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="97.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-rock" inkscape:label="Label: Rock"
-                x="18.6" y="99.2"
+                x="18.2" y="99.2"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Rock</text>
         </g>
         <g id="opt-tower" inkscape:label="Option: Tower">
           <rect id="cb-tower" inkscape:label="Checkbox: Tower"
-                x="14.9" y="101.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="101.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-tower" inkscape:label="Label: Tower"
-                x="18.6" y="103.7"
+                x="18.2" y="103.7"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Tower</text>
         </g>
         <g id="opt-wall" inkscape:label="Option: Wall">
           <rect id="cb-wall" inkscape:label="Checkbox: Wall"
-                x="14.9" y="106.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="106.1" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-wall" inkscape:label="Label: Wall"
-                x="18.6" y="108.2"
+                x="18.2" y="108.2"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Wall</text>
         </g>
         <g id="opt-wreck" inkscape:label="Option: Wreck">
           <rect id="cb-wreck" inkscape:label="Checkbox: Wreck"
-                x="14.9" y="110.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="110.6" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-wreck" inkscape:label="Label: Wreck"
-                x="18.6" y="112.7"
+                x="18.2" y="112.7"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Wreck</text>
         </g>
       </g>
 
       <g id="panel-gear" inkscape:label="Panel: Gear">
         <rect id="panel-gear-border" inkscape:label="Gear Panel Border"
-              x="13.6" y="114.5" width="19.6" height="27.2" rx="1.6" ry="1.6"
+              x="13.6" y="114.5" width="17.0" height="27.2" rx="1.6" ry="1.6"
               fill="none" stroke="#a4cae0" stroke-width="0.38" />
         <text id="panel-gear-label" inkscape:label="Panel Label: Gear"
-              transform="translate(32.15, 128.1) rotate(-90)" x="0" y="0" text-anchor="middle"
+              transform="translate(29.65, 128.1) rotate(-90)" x="0" y="0" text-anchor="middle"
               letter-spacing="0.25"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.15" font-weight="400" fill="#a4cae0">Gear</text>
         <g id="opt-camera" inkscape:label="Option: Camera">
           <rect id="cb-camera" inkscape:label="Checkbox: Camera"
-                x="14.9" y="115.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="115.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-camera" inkscape:label="Label: Camera"
-                x="18.6" y="117.6"
+                x="18.2" y="117.6"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Camera</text>
         </g>
         <g id="opt-knife" inkscape:label="Option: Knife">
           <rect id="cb-knife" inkscape:label="Checkbox: Knife"
-                x="14.9" y="120.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="120.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-knife" inkscape:label="Label: Knife"
-                x="18.6" y="122.1"
+                x="18.2" y="122.1"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Knife</text>
         </g>
         <g id="opt-light" inkscape:label="Option: Light">
           <rect id="cb-light" inkscape:label="Checkbox: Light"
-                x="14.9" y="124.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="124.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-light" inkscape:label="Label: Light"
-                x="18.6" y="126.6"
+                x="18.2" y="126.6"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Light</text>
         </g>
         <g id="opt-scooter" inkscape:label="Option: Scooter">
           <rect id="cb-scooter" inkscape:label="Checkbox: Scooter"
-                x="14.9" y="129.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="129.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-scooter" inkscape:label="Label: Scooter"
-                x="18.6" y="131.1"
+                x="18.2" y="131.1"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Scooter</text>
         </g>
         <g id="opt-slate" inkscape:label="Option: Slate">
           <rect id="cb-slate" inkscape:label="Checkbox: Slate"
-                x="14.9" y="133.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="133.5" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-slate" inkscape:label="Label: Slate"
-                x="18.6" y="135.6"
+                x="18.2" y="135.6"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">Slate</text>
         </g>
         <g id="opt-smb" inkscape:label="Option: SMB">
           <rect id="cb-smb" inkscape:label="Checkbox: SMB"
-                x="14.9" y="138.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
+                x="14.6" y="138.0" width="2.65" height="2.65" rx="0.3" ry="0.3"
                 fill="none" stroke="#23212b" stroke-width="0.29" />
           <text id="label-smb" inkscape:label="Label: SMB"
-                x="18.6" y="140.1"
+                x="18.2" y="140.1"
                 font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.2" font-weight="400" fill="#15151a">SMB</text>
         </g>
       </g>
@@ -508,73 +508,72 @@
       </g>
     </g>
 
-    <g id="weather-icons" inkscape:label="Weather Icons (Regular Hexagon)">
-      <g id="weather-partly-cloudy" inkscape:label="Weather: Partly Cloudy" transform="translate(77.60, 83.80) scale(0.85) translate(-71.92, -81.88)">
-        <g id="weather-partly-cloudy-sun" inkscape:label="Sun Behind Cloud">
-          <line x1="70.9" y1="80.55" x2="70.9" y2="79.75" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <line x1="69.95" y1="80.95" x2="69.38" y2="80.38" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <line x1="69.55" y1="81.9" x2="68.75" y2="81.9" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <line x1="69.95" y1="82.85" x2="69.38" y2="83.42" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <line x1="70.9" y1="83.25" x2="70.9" y2="84.0" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <line x1="71.85" y1="80.95" x2="72.35" y2="80.45" stroke="#e2b238" stroke-width="0.34" stroke-linecap="round" />
-          <circle cx="70.9" cy="81.9" r="0.98" fill="#ffffff" stroke="#e2b238" stroke-width="0.36" />
-        </g>
-        <path id="weather-partly-cloudy-cloud" inkscape:label="Partly Cloudy Cloud Outline"
-              d="M 71.15 83.85 L 74.25 83.85 C 74.78 83.85 75.08 83.48 75.08 83.02 C 75.08 82.58 74.76 82.22 74.32 82.18 C 74.28 81.48 73.72 80.95 73.0 80.95 C 72.35 80.95 71.82 81.38 71.68 81.96 C 71.54 81.91 71.38 81.88 71.22 81.88 C 70.66 81.88 70.28 82.32 70.28 82.86 C 70.28 83.42 70.65 83.85 71.15 83.85 Z"
-              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.32" stroke-linejoin="round" />
+    <g id="weather-icons" inkscape:label="Weather Icons (Regular Pentagram)">
+      <g id="weather-sunny" inkscape:label="Weather: Sunny" transform="translate(83.60, 81.10)">
+        <circle id="weather-sunny-disc" cx="0" cy="0" r="1.12" fill="#ffffff" stroke="#e2b238" stroke-width="0.32" />
+        <line x1="0" y1="-1.55" x2="0" y2="-2.20" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="0" y1="1.55" x2="0" y2="2.20" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="-1.55" y1="0" x2="-2.20" y2="0" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="1.55" y1="0" x2="2.20" y2="0" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="-1.10" y1="-1.10" x2="-1.56" y2="-1.56" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="1.10" y1="-1.10" x2="1.56" y2="-1.56" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="-1.10" y1="1.10" x2="-1.56" y2="1.56" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
+        <line x1="1.10" y1="1.10" x2="1.56" y2="1.56" stroke="#e2b238" stroke-width="0.30" stroke-linecap="round" />
       </g>
 
-      <g id="weather-sunny" inkscape:label="Weather: Sunny" transform="translate(82.80, 80.80) scale(0.85) translate(-78.40, -79.70)">
-        <circle cx="78.4" cy="79.7" r="1.45" fill="#ffffff" stroke="#e2b238" stroke-width="0.40" />
-        <line x1="78.4" y1="77.75" x2="78.4" y2="76.90" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="78.4" y1="81.65" x2="78.4" y2="82.50" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="76.45" y1="79.7" x2="75.60" y2="79.7" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="80.35" y1="79.7" x2="81.20" y2="79.7" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="77.02" y1="78.32" x2="76.42" y2="77.72" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="79.78" y1="78.32" x2="80.38" y2="77.72" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="77.02" y1="81.08" x2="76.42" y2="81.68" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-        <line x1="79.78" y1="81.08" x2="80.38" y2="81.68" stroke="#e2b238" stroke-width="0.36" stroke-linecap="round" />
-      </g>
-
-      <g id="weather-cloudy" inkscape:label="Weather: Cloudy" transform="translate(88.00, 83.80) scale(0.85) translate(-84.65, -82.35)">
+      <g id="weather-cloudy" inkscape:label="Weather: Cloudy" transform="translate(88.64, 84.76)">
         <path id="weather-cloudy-outline" inkscape:label="Cloud Outline"
-              d="M 82.45 84.15 L 86.75 84.15 C 87.38 84.15 87.82 83.68 87.82 83.08 C 87.82 82.52 87.42 82.06 86.88 82.00 C 86.80 81.10 86.08 80.42 85.16 80.42 C 84.42 80.42 83.78 80.86 83.52 81.50 C 83.34 81.42 83.14 81.38 82.92 81.38 C 82.12 81.38 81.48 82.00 81.48 82.78 C 81.48 83.56 81.92 84.15 82.45 84.15 Z"
-              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.32" stroke-linejoin="round" />
+              d="M -1.50 1.45 L 1.48 1.45 C 1.92 1.45 2.20 1.08 2.20 0.62 C 2.20 0.18 1.92 -0.18 1.54 -0.24 C 1.46 -0.96 0.90 -1.45 0.18 -1.45 C -0.38 -1.45 -0.84 -1.12 -1.04 -0.62 C -1.18 -0.68 -1.32 -0.70 -1.46 -0.70 C -1.94 -0.70 -2.20 -0.24 -2.20 0.32 C -2.20 0.96 -1.90 1.45 -1.50 1.45 Z"
+              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.30" stroke-linejoin="round" />
       </g>
 
-      <g id="weather-rain" inkscape:label="Weather: Rain" transform="translate(77.60, 89.80) scale(0.85) translate(-73.88, -87.86)">
-        <g id="weather-rain-drops" inkscape:label="Rain Drops">
-          <line x1="72.45" y1="88.85" x2="72.18" y2="90.05" stroke="#3167a3" stroke-width="0.38" stroke-linecap="round" />
-          <line x1="73.85" y1="88.85" x2="73.50" y2="90.55" stroke="#3167a3" stroke-width="0.40" stroke-linecap="round" />
-          <line x1="75.20" y1="88.85" x2="74.92" y2="90.05" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
-        </g>
-        <path id="weather-rain-cloud" inkscape:label="Rain Cloud Outline"
-              d="M 71.85 88.65 L 75.85 88.65 C 76.44 88.65 76.86 88.22 76.86 87.64 C 76.86 87.10 76.48 86.66 75.96 86.60 C 75.88 85.78 75.20 85.18 74.36 85.18 C 73.68 85.18 73.08 85.58 72.84 86.18 C 72.66 86.10 72.46 86.06 72.26 86.06 C 71.50 86.06 70.90 86.64 70.90 87.38 C 70.90 88.10 71.32 88.65 71.85 88.65 Z"
-              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.32" stroke-linejoin="round" />
-      </g>
-
-      <g id="weather-windy-rain" inkscape:label="Weather: Windy Rain" transform="translate(88.00, 89.80) scale(0.85) translate(-84.00, -87.75)">
+      <g id="weather-windy-rain" inkscape:label="Weather: Windy Rain" transform="translate(86.72, 90.69)">
         <g id="weather-windy-rain-streaks" inkscape:label="Driving Rain Streaks">
-          <line x1="80.75" y1="88.75" x2="79.75" y2="90.85" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
-          <line x1="81.90" y1="88.75" x2="81.05" y2="90.55" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
-          <line x1="83.05" y1="88.75" x2="81.98" y2="91.02" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
-          <line x1="84.20" y1="88.75" x2="83.35" y2="90.55" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
-          <line x1="85.35" y1="88.75" x2="84.42" y2="90.75" stroke="#3167a3" stroke-width="0.36" stroke-linecap="round" />
+          <line x1="-1.65" y1="0.80" x2="-2.15" y2="2.18" stroke="#3167a3" stroke-width="0.30" stroke-linecap="round" />
+          <line x1="-0.92" y1="0.80" x2="-1.38" y2="2.02" stroke="#3167a3" stroke-width="0.30" stroke-linecap="round" />
+          <line x1="-0.20" y1="0.80" x2="-0.70" y2="2.18" stroke="#3167a3" stroke-width="0.30" stroke-linecap="round" />
+          <line x1="0.48" y1="0.80" x2="0.02" y2="2.02" stroke="#3167a3" stroke-width="0.30" stroke-linecap="round" />
         </g>
         <path id="weather-windy-rain-cloud" inkscape:label="Storm Cloud Outline"
-              d="M 80.75 88.48 L 85.20 88.48 C 85.88 88.48 86.36 87.98 86.36 87.34 C 86.36 86.74 85.94 86.24 85.36 86.18 C 85.26 85.26 84.48 84.56 83.52 84.56 C 82.76 84.56 82.08 85.00 81.80 85.68 C 81.60 85.59 81.36 85.55 81.14 85.55 C 80.28 85.55 79.60 86.22 79.60 87.05 C 79.60 87.86 80.10 88.48 80.75 88.48 Z"
-              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.36" stroke-linejoin="round" />
+              d="M -1.68 0.55 L 0.12 0.55 C 0.42 0.55 0.62 0.28 0.62 -0.05 C 0.62 -0.36 0.42 -0.60 0.16 -0.64 C 0.10 -1.24 -0.30 -1.68 -0.82 -1.68 C -1.20 -1.68 -1.52 -1.42 -1.64 -1.04 C -1.72 -1.08 -1.80 -1.10 -1.88 -1.10 C -2.08 -1.10 -2.20 -0.80 -2.20 -0.30 C -2.20 0.18 -1.98 0.55 -1.68 0.55 Z"
+              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.30" stroke-linejoin="round" />
         <g id="weather-windy-rain-gusts" inkscape:label="Horizontal Wind Gust Lines">
           <path id="weather-wind-gust-top" inkscape:label="Top Wind Gust"
-                d="M 85.95 85.82 L 88.15 85.82 C 88.62 85.82 88.88 85.50 88.82 85.14 C 88.76 84.82 88.45 84.66 88.16 84.80"
-                fill="none" stroke="#1a1a1f" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round" />
+                d="M 0.58 -0.92 L 1.48 -0.92 C 1.72 -0.92 1.85 -1.08 1.80 -1.28 C 1.76 -1.42 1.60 -1.48 1.48 -1.40"
+                fill="none" stroke="#1a1a1f" stroke-width="0.26" stroke-linecap="round" stroke-linejoin="round" />
           <path id="weather-wind-gust-mid" inkscape:label="Middle Wind Gust"
-                d="M 86.65 86.88 L 89.85 86.88 C 90.42 86.88 90.75 86.48 90.68 86.04 C 90.61 85.64 90.22 85.44 89.86 85.62"
-                fill="none" stroke="#1a1a1f" stroke-width="0.34" stroke-linecap="round" stroke-linejoin="round" />
+                d="M 0.80 -0.26 L 1.84 -0.26 C 2.08 -0.26 2.22 -0.44 2.18 -0.64 C 2.14 -0.80 1.96 -0.88 1.82 -0.78"
+                fill="none" stroke="#1a1a1f" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round" />
           <path id="weather-wind-gust-bot" inkscape:label="Bottom Wind Gust"
-                d="M 86.48 87.92 L 88.65 87.92 C 89.10 87.92 89.36 88.24 89.30 88.58 C 89.24 88.88 88.94 89.04 88.66 88.90"
-                fill="none" stroke="#1a1a1f" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" />
+                d="M 0.72 0.36 L 1.54 0.36 C 1.76 0.36 1.88 0.52 1.84 0.70 C 1.80 0.84 1.66 0.90 1.52 0.82"
+                fill="none" stroke="#1a1a1f" stroke-width="0.26" stroke-linecap="round" stroke-linejoin="round" />
         </g>
+      </g>
+
+      <g id="weather-rain" inkscape:label="Weather: Rain" transform="translate(80.48, 90.69)">
+        <g id="weather-rain-drops" inkscape:label="Rain Drops">
+          <line x1="-1.12" y1="0.82" x2="-1.36" y2="1.96" stroke="#3167a3" stroke-width="0.32" stroke-linecap="round" />
+          <line x1="0.02" y1="0.82" x2="-0.26" y2="2.18" stroke="#3167a3" stroke-width="0.34" stroke-linecap="round" />
+          <line x1="1.18" y1="0.82" x2="0.92" y2="1.96" stroke="#3167a3" stroke-width="0.32" stroke-linecap="round" />
+        </g>
+        <path id="weather-rain-cloud" inkscape:label="Rain Cloud Outline"
+              d="M -1.48 0.52 L 1.48 0.52 C 1.92 0.52 2.20 0.16 2.20 -0.28 C 2.20 -0.70 1.92 -1.04 1.54 -1.10 C 1.46 -1.78 0.90 -2.20 0.18 -2.20 C -0.38 -2.20 -0.84 -1.90 -1.04 -1.44 C -1.18 -1.50 -1.32 -1.52 -1.46 -1.52 C -1.94 -1.52 -2.20 -1.08 -2.20 -0.54 C -2.20 0.06 -1.90 0.52 -1.48 0.52 Z"
+              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.30" stroke-linejoin="round" />
+      </g>
+
+      <g id="weather-partly-cloudy" inkscape:label="Weather: Partly Cloudy" transform="translate(78.56, 84.76)">
+        <g id="weather-partly-cloudy-sun" inkscape:label="Sun Behind Cloud">
+          <line x1="-0.85" y1="-1.42" x2="-0.85" y2="-1.98" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <line x1="-1.45" y1="-1.18" x2="-1.86" y2="-1.58" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <line x1="-1.70" y1="-0.56" x2="-2.20" y2="-0.56" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <line x1="-1.45" y1="0.06" x2="-1.86" y2="0.46" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <line x1="-0.85" y1="0.30" x2="-0.85" y2="0.86" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <line x1="-0.25" y1="-1.18" x2="0.16" y2="-1.58" stroke="#e2b238" stroke-width="0.28" stroke-linecap="round" />
+          <circle cx="-0.85" cy="-0.56" r="0.72" fill="#ffffff" stroke="#e2b238" stroke-width="0.30" />
+        </g>
+        <path id="weather-partly-cloudy-cloud" inkscape:label="Partly Cloudy Cloud Outline"
+              d="M -0.58 1.65 L 1.62 1.65 C 1.98 1.65 2.20 1.38 2.20 1.02 C 2.20 0.68 1.96 0.42 1.64 0.38 C 1.58 -0.18 1.16 -0.58 0.62 -0.58 C 0.16 -0.58 -0.22 -0.30 -0.36 0.12 C -0.46 0.08 -0.56 0.06 -0.68 0.06 C -1.04 0.06 -1.26 0.40 -1.26 0.86 C -1.26 1.32 -0.96 1.65 -0.58 1.65 Z"
+              fill="#ffffff" stroke="#1a1a1f" stroke-width="0.30" stroke-linejoin="round" />
       </g>
     </g>
 
@@ -635,6 +634,7 @@
     </g>
 
     <g id="exposure-suits" inkscape:label="Exposure Suits &amp; Accessories">
+      <g id="exposure-suits-icons" inkscape:label="Suit &amp; Accessory Silhouettes" transform="translate(-3.5, 0)">
       <g id="suit-drysuit" inkscape:label="Suit: Drysuit">
         <path id="suit-drysuit-silhouette" inkscape:label="Drysuit Silhouette"
               d="M 48.85 113.50 L 48.85 112.50 C 48.85 112.30 49.00 112.22 49.22 112.22
@@ -784,6 +784,16 @@
               fill="#0a0a0c" />
         <rect id="suit-bootie-checkbox" inkscape:label="Bootie Checkbox" x="86.25" y="127.05" width="2.75" height="2.75" rx="0.15" fill="#ffffff" />
       </g>
+      </g>
+
+      <g id="suit-other" inkscape:label="Suit Option: Other (Undergarment etc.)">
+        <text id="suit-other-label" inkscape:label="Label: Other"
+              x="95.2" y="116.5" text-anchor="middle"
+              font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.3" fill="#15151a">Other</text>
+        <rect id="suit-other-box" inkscape:label="Box: Other Suit Option"
+              x="89.6" y="117.5" width="11.2" height="14.0" rx="0.35" ry="0.35"
+              fill="#ffffff" stroke="#b8bcbf" stroke-width="0.28" />
+      </g>
     </g>
 
     <g id="gas-tank" inkscape:label="Scuba Gas Tank">
@@ -814,37 +824,37 @@
         <rect id="tank-cells-bg" inkscape:label="White Cells Background" x="102.2" y="74.0" width="9.8" height="30.0" rx="0.2" fill="#ffffff" stroke="#8d9399" stroke-width="0.28" />
 
         <g id="tank-cell-material-volume" inkscape:label="Tank Cells: St / Al / L">
-          <line x1="107.1" y1="74.0" x2="107.1" y2="81.6" stroke="#8d9399" stroke-width="0.32" />
-          <line x1="102.2" y1="77.8" x2="107.1" y2="77.8" stroke="#8d9399" stroke-width="0.32" />
-          <line x1="102.2" y1="81.6" x2="112.0" y2="81.6" stroke="#8d9399" stroke-width="0.38" />
+          <line x1="106.1" y1="74.0" x2="106.1" y2="80.1" stroke="#8d9399" stroke-width="0.32" />
+          <line x1="102.2" y1="77.05" x2="106.1" y2="77.05" stroke="#8d9399" stroke-width="0.32" />
+          <line x1="102.2" y1="80.1" x2="112.0" y2="80.1" stroke="#8d9399" stroke-width="0.38" />
           <g id="tank-cell-st" inkscape:label="Material: St (Steel)">
-            <text id="tank-label-st" inkscape:label="Label: St" x="104.65" y="76.75" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.25" fill="#a8adb3">St</text>
+            <text id="tank-label-st" inkscape:label="Label: St" x="104.15" y="76.25" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.85" fill="#a8adb3">St</text>
           </g>
           <g id="tank-cell-al" inkscape:label="Material: Al (Aluminum)">
-            <text id="tank-label-al" inkscape:label="Label: Al" x="104.65" y="80.55" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.25" fill="#a8adb3">Al</text>
+            <text id="tank-label-al" inkscape:label="Label: Al" x="104.15" y="79.30" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.85" fill="#a8adb3">Al</text>
           </g>
           <g id="tank-cell-liters" inkscape:label="Volume: L (Liters)">
-            <text id="tank-label-liters" inkscape:label="Label: L" x="109.55" y="79.65" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="5.0" fill="#a8adb3">L</text>
+            <text id="tank-label-liters" inkscape:label="Label: L" x="109.05" y="78.65" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="4.2" fill="#a8adb3">L</text>
           </g>
         </g>
 
         <g id="tank-cell-o2" inkscape:label="Tank Cell: O2%">
-          <line x1="102.2" y1="87.5" x2="112.0" y2="87.5" stroke="#8d9399" stroke-width="0.38" />
-          <text id="tank-label-o2" inkscape:label="Label: O2%" x="102.65" y="83.85" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">O<tspan font-size="72%" dy="0.55">2</tspan><tspan dy="-0.55">%</tspan></text>
+          <line x1="102.2" y1="86.1" x2="112.0" y2="86.1" stroke="#8d9399" stroke-width="0.38" />
+          <text id="tank-label-o2" inkscape:label="Label: O2%" x="102.65" y="82.4" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">O<tspan font-size="72%" dy="0.55">2</tspan><tspan dy="-0.55">%</tspan></text>
         </g>
 
         <g id="tank-cell-in" inkscape:label="Tank Cell: In Pressure">
-          <line x1="102.2" y1="93.1" x2="112.0" y2="93.1" stroke="#8d9399" stroke-width="0.38" />
-          <text id="tank-label-in" inkscape:label="Label: In" x="102.65" y="89.65" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">In</text>
+          <line x1="102.2" y1="92.1" x2="112.0" y2="92.1" stroke="#8d9399" stroke-width="0.38" />
+          <text id="tank-label-in" inkscape:label="Label: In" x="102.65" y="88.4" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">In</text>
         </g>
 
         <g id="tank-cell-out" inkscape:label="Tank Cell: Out Pressure">
-          <line x1="102.2" y1="98.7" x2="112.0" y2="98.7" stroke="#8d9399" stroke-width="0.38" />
-          <text id="tank-label-out" inkscape:label="Label: Out" x="102.65" y="95.25" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">Out</text>
+          <line x1="102.2" y1="98.1" x2="112.0" y2="98.1" stroke="#8d9399" stroke-width="0.38" />
+          <text id="tank-label-out" inkscape:label="Label: Out" x="102.65" y="94.4" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#15151a">Out</text>
         </g>
 
         <g id="tank-cell-delta" inkscape:label="Tank Cell: Gas Used (∇)">
-          <text id="tank-label-delta" inkscape:label="Label: ∇" x="102.70" y="101.00" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.15" fill="#15151a">∇</text>
+          <text id="tank-label-delta" inkscape:label="Label: ∇" x="102.70" y="100.4" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.15" fill="#15151a">∇</text>
         </g>
       </g>
 
@@ -856,36 +866,36 @@
 
     <g id="dive-weight" inkscape:label="Dive Weight &amp; Buoyancy">
       <path id="weight-handle" inkscape:label="Weight Handle Loop"
-            d="M 103.50 117.40 C 103.50 114.85 104.70 113.65 106.60 113.65 C 108.50 113.65 109.70 114.85 109.70 117.40"
-            fill="none" stroke="#0a0a0c" stroke-width="1.10" stroke-linecap="round" />
+            d="M 105.80 117.40 C 105.80 114.85 106.85 113.65 108.40 113.65 C 109.95 113.65 111.00 114.85 111.00 117.40"
+            fill="none" stroke="#0a0a0c" stroke-width="1.05" stroke-linecap="round" />
 
       <path id="weight-body" inkscape:label="Weight Trapezoid Body"
-            d="M 101.15 117.00 L 112.05 117.00 C 112.28 117.00 112.42 117.14 112.46 117.36
-               L 114.08 128.18 C 114.12 128.44 113.94 128.60 113.68 128.60
-               L 99.52 128.60 C 99.26 128.60 99.08 128.44 99.12 128.18
-               L 100.74 117.36 C 100.78 117.14 100.92 117.00 101.15 117.00 Z"
+            d="M 104.20 117.00 L 112.60 117.00 C 112.82 117.00 112.96 117.14 113.00 117.36
+               L 114.16 128.18 C 114.20 128.44 114.02 128.60 113.76 128.60
+               L 103.04 128.60 C 102.78 128.60 102.60 128.44 102.64 128.18
+               L 103.80 117.36 C 103.84 117.14 103.98 117.00 104.20 117.00 Z"
             fill="#0a0a0c" />
 
       <g id="weight-value-box" inkscape:label="Weight Value Input Area">
-        <rect id="weight-value-rect" inkscape:label="Weight Value Box" x="101.9" y="118.5" width="9.4" height="4.4" rx="0.15" fill="#ffffff" stroke="#8d9399" stroke-width="0.22" />
+        <rect id="weight-value-rect" inkscape:label="Weight Value Box" x="104.8" y="118.5" width="7.2" height="4.4" rx="0.15" fill="#ffffff" stroke="#8d9399" stroke-width="0.22" />
       </g>
 
       <g id="weight-rating-strip" inkscape:label="Weight Rating Cells (L / ✓ / H)">
-        <rect id="weight-rating-bg" inkscape:label="Rating Cells Frame" x="101.9" y="123.2" width="9.4" height="2.5" rx="0.1" fill="#ffffff" stroke="#8d9399" stroke-width="0.22" />
-        <line x1="105.03" y1="123.2" x2="105.03" y2="125.7" stroke="#8d9399" stroke-width="0.22" />
-        <line x1="108.17" y1="123.2" x2="108.17" y2="125.7" stroke="#8d9399" stroke-width="0.22" />
+        <rect id="weight-rating-bg" inkscape:label="Rating Cells Frame" x="104.8" y="123.2" width="7.2" height="2.5" rx="0.1" fill="#ffffff" stroke="#8d9399" stroke-width="0.22" />
+        <line x1="107.2" y1="123.2" x2="107.2" y2="125.7" stroke="#8d9399" stroke-width="0.22" />
+        <line x1="109.6" y1="123.2" x2="109.6" y2="125.7" stroke="#8d9399" stroke-width="0.22" />
         <g id="weight-rating-l" inkscape:label="Weight Rating: L (Light)">
-          <text id="weight-label-l" inkscape:label="Label: L" x="103.47" y="125.2" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#a8adb3">L</text>
+          <text id="weight-label-l" inkscape:label="Label: L" x="106.0" y="125.1" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.85" fill="#a8adb3">L</text>
         </g>
         <g id="weight-rating-check" inkscape:label="Weight Rating: Checkmark (Good)">
-          <text id="weight-label-check" inkscape:label="Label: ✓" x="106.60" y="125.2" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.05" fill="#a8adb3">✓</text>
+          <text id="weight-label-check" inkscape:label="Label: ✓" x="108.4" y="125.1" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.85" fill="#a8adb3">✓</text>
         </g>
         <g id="weight-rating-h" inkscape:label="Weight Rating: H (Heavy)">
-          <text id="weight-label-h" inkscape:label="Label: H" x="109.73" y="125.2" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.0" fill="#a8adb3">H</text>
+          <text id="weight-label-h" inkscape:label="Label: H" x="110.8" y="125.1" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.85" fill="#a8adb3">H</text>
         </g>
       </g>
 
-      <text id="weight-unit-label" inkscape:label="Label: KG" x="106.6" y="127.8" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.2" fill="#ffffff">KG</text>
+      <text id="weight-unit-label" inkscape:label="Label: KG" x="108.4" y="127.8" text-anchor="middle" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="2.1" fill="#ffffff">KG</text>
     </g>
 
     <g id="footer-section" inkscape:label="Buddies, Sign/Stamp &amp; Credits">
