@@ -20,7 +20,24 @@
                       inkscape:pagecheckerboard="0"
                       inkscape:deskcolor="#d1d1d1"
                       inkscape:document-units="mm"
-                      showgrid="false" />
+                      showgrid="false">
+    <inkscape:page id="page-front"
+                   inkscape:label="Front (Dive Log)"
+                   x="0"
+                   y="0"
+                   width="297"
+                   height="210"
+                   margin="0"
+                   bleed="0" />
+    <inkscape:page id="page-back"
+                   inkscape:label="Back (Notes)"
+                   x="0"
+                   y="220"
+                   width="297"
+                   height="210"
+                   margin="0"
+                   bleed="0" />
+  </sodipodi:namedview>
 
   <defs id="dive-sheet-defs">
     <linearGradient id="grad-visibility"
@@ -70,77 +87,77 @@
             fill="none" stroke="#c4c7ca" stroke-width="0.25"
             stroke-dasharray="1 1" />
       <g id="filofax-binder-holes" inkscape:label="Filofax Binder Holes (19-19-51-19-19mm)">
-        <circle id="filofax-hole-1" inkscape:label="Filofax Hole 1 (y=25.5mm)"
-                cx="6" cy="25.5" r="2.95"
+        <circle id="filofax-hole-1" inkscape:label="Filofax Hole 1 (y=32.5mm)"
+                cx="6" cy="32.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-2" inkscape:label="Filofax Hole 2 (y=44.5mm)"
-                cx="6" cy="44.5" r="2.95"
+        <circle id="filofax-hole-2" inkscape:label="Filofax Hole 2 (y=51.5mm)"
+                cx="6" cy="51.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-3" inkscape:label="Filofax Hole 3 (y=63.5mm)"
-                cx="6" cy="63.5" r="2.95"
+        <circle id="filofax-hole-3" inkscape:label="Filofax Hole 3 (y=70.5mm)"
+                cx="6" cy="70.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-4" inkscape:label="Filofax Hole 4 (y=114.5mm)"
-                cx="6" cy="114.5" r="2.95"
+        <circle id="filofax-hole-4" inkscape:label="Filofax Hole 4 (y=121.5mm)"
+                cx="6" cy="121.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-5" inkscape:label="Filofax Hole 5 (y=133.5mm)"
-                cx="6" cy="133.5" r="2.95"
+        <circle id="filofax-hole-5" inkscape:label="Filofax Hole 5 (y=140.5mm)"
+                cx="6" cy="140.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-6" inkscape:label="Filofax Hole 6 (y=152.5mm)"
-                cx="6" cy="152.5" r="2.95"
+        <circle id="filofax-hole-6" inkscape:label="Filofax Hole 6 (y=159.5mm)"
+                cx="6" cy="159.5" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
       </g>
     </g>
 
     <g id="header-section" inkscape:label="Header Box">
       <rect id="header-border" inkscape:label="Header Outer Border"
-            x="14.8" y="2.6" width="100.0" height="33.6" rx="2.8" ry="2.8"
+            x="14.8" y="4.6" width="100.0" height="31.6" rx="2.8" ry="2.8"
             fill="none" stroke="#969da2" stroke-width="0.9" />
 
       <g id="header-star-rating" inkscape:label="5-Star Rating Pill">
         <rect id="header-star-pill" inkscape:label="Star Rating Pill Outline"
-              x="91.2" y="3.8" width="22.0" height="4.2" rx="1.4" ry="1.4"
+              x="91.2" y="5.8" width="22.0" height="4.2" rx="1.4" ry="1.4"
               fill="none" stroke="#b4d4e8" stroke-width="0.35" />
         <polygon id="header-star-1" inkscape:label="Star 1"
-                 points="94.000,4.100 94.435,5.351 95.759,5.378 94.704,6.179 95.087,7.447 94.000,6.690 92.913,7.447 93.296,6.179 92.241,5.378 93.565,5.351"
+                 points="94.000,6.100 94.435,7.351 95.759,7.378 94.704,8.179 95.087,9.447 94.000,8.690 92.913,9.447 93.296,8.179 92.241,7.378 93.565,7.351"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-2" inkscape:label="Star 2"
-                 points="98.100,4.100 98.535,5.351 99.859,5.378 98.804,6.179 99.187,7.447 98.100,6.690 97.013,7.447 97.396,6.179 96.341,5.378 97.665,5.351"
+                 points="98.100,6.100 98.535,7.351 99.859,7.378 98.804,8.179 99.187,9.447 98.100,8.690 97.013,9.447 97.396,8.179 96.341,7.378 97.665,7.351"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-3" inkscape:label="Star 3"
-                 points="102.200,4.100 102.635,5.351 103.959,5.378 102.904,6.179 103.287,7.447 102.200,6.690 101.113,7.447 101.496,6.179 100.441,5.378 101.765,5.351"
+                 points="102.200,6.100 102.635,7.351 103.959,7.378 102.904,8.179 103.287,9.447 102.200,8.690 101.113,9.447 101.496,8.179 100.441,7.378 101.765,7.351"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-4" inkscape:label="Star 4"
-                 points="106.300,4.100 106.735,5.351 108.059,5.378 107.004,6.179 107.387,7.447 106.300,6.690 105.213,7.447 105.596,6.179 104.541,5.378 105.865,5.351"
+                 points="106.300,6.100 106.735,7.351 108.059,7.378 107.004,8.179 107.387,9.447 106.300,8.690 105.213,9.447 105.596,8.179 104.541,7.378 105.865,7.351"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
         <polygon id="header-star-5" inkscape:label="Star 5"
-                 points="110.400,4.100 110.835,5.351 112.159,5.378 111.104,6.179 111.487,7.447 110.400,6.690 109.313,7.447 109.696,6.179 108.641,5.378 109.965,5.351"
+                 points="110.400,6.100 110.835,7.351 112.159,7.378 111.104,8.179 111.487,9.447 110.400,8.690 109.313,9.447 109.696,8.179 108.641,7.378 109.965,7.351"
                  fill="none" stroke="#e6ab2e" stroke-width="0.34" stroke-linejoin="round" />
       </g>
 
       <g id="field-dive-number" inkscape:label="Field: Dive#">
         <text id="label-dive-number" inkscape:label="Label: Dive#"
-              x="17.5" y="10.1"
+              x="17.5" y="12.1"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.7" font-weight="400" fill="#15151a">Dive#</text>
         <rect id="box-dive-number" inkscape:label="Box: Dive#"
-              x="29.8" y="5.4" width="14.5" height="6.8" rx="0.3" ry="0.3"
+              x="29.8" y="7.74" width="14.5" height="6.12" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-date" inkscape:label="Field: Date">
         <text id="label-date" inkscape:label="Label: Date"
-              x="47.6" y="10.1"
+              x="47.6" y="12.1"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.7" font-weight="400" fill="#15151a">Date</text>
         <rect id="box-date" inkscape:label="Box: Date"
-              x="58.2" y="5.4" width="29.8" height="6.8" rx="0.3" ry="0.3"
+              x="58.2" y="7.74" width="29.8" height="6.12" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
       <g id="field-rep" inkscape:label="Field: Rep">
         <text id="label-rep" inkscape:label="Label: Rep"
-              x="94.2" y="12.7"
+              x="94.2" y="14.7"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.4" font-weight="400" fill="#15151a">Rep</text>
         <rect id="box-rep" inkscape:label="Box: Rep"
-              x="102.4" y="8.8" width="7.6" height="5.4" rx="0.3" ry="0.3"
+              x="102.4" y="11.07" width="7.6" height="4.86" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
@@ -176,7 +193,7 @@
               x="17.5" y="31.8"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.5" font-weight="400" fill="#15151a">Time-in</text>
         <rect id="box-time-in" inkscape:label="Box: Time-in"
-              x="32.2" y="27.2" width="14.5" height="6.8" rx="0.3" ry="0.3"
+              x="32.2" y="27.54" width="14.5" height="6.12" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
@@ -185,7 +202,7 @@
               x="49.5" y="31.8"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.5" font-weight="400" fill="#15151a">Out</text>
         <rect id="box-out" inkscape:label="Box: Out"
-              x="57.6" y="27.2" width="14.0" height="6.8" rx="0.3" ry="0.3"
+              x="57.6" y="27.54" width="14.0" height="6.12" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
 
@@ -194,7 +211,7 @@
               x="75.2" y="31.8"
               font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.5" font-weight="400" fill="#15151a">Duration</text>
         <rect id="box-duration" inkscape:label="Box: Duration"
-              x="92.0" y="27.2" width="15.8" height="6.8" rx="0.3" ry="0.3"
+              x="92.0" y="27.54" width="15.8" height="6.12" rx="0.3" ry="0.3"
               fill="none" stroke="#b8bcbf" stroke-width="0.28" />
       </g>
     </g>
@@ -281,16 +298,28 @@
         </g>
       </g>
 
-      <g id="dive-watch" inkscape:label="Abstract Round Dive Watch (Sat, CNS-O2%, Heart, RMV)">
+      <g id="dive-watch" inkscape:label="Abstract Round Dive Watch (N2%, CNS-O2%, Heart, RMV)">
         <g id="watch-strap-top" inkscape:label="Watch Strap (Top Truncated)">
           <path id="watch-strap-top-body" inkscape:label="Top Strap Stub"
                 d="M 78.70,38.80 L 89.30,38.80 L 89.80,44.80 L 78.20,44.80 Z"
                 fill="#0a0a0c" />
+          <rect id="watch-strap-top-cutout-1" inkscape:label="Top Strap Vent Cutout (Outer)"
+                x="80.00" y="39.45" width="8.00" height="1.45" rx="0.68" ry="0.68"
+                fill="#ffffff" />
+          <rect id="watch-strap-top-cutout-2" inkscape:label="Top Strap Vent Cutout (Inner)"
+                x="79.80" y="41.60" width="8.40" height="1.45" rx="0.68" ry="0.68"
+                fill="#ffffff" />
         </g>
         <g id="watch-strap-bottom" inkscape:label="Watch Strap (Bottom Truncated)">
           <path id="watch-strap-bottom-body" inkscape:label="Bottom Strap Stub"
                 d="M 78.20,68.60 L 89.80,68.60 L 89.30,74.60 L 78.70,74.60 Z"
                 fill="#0a0a0c" />
+          <rect id="watch-strap-bottom-cutout-1" inkscape:label="Bottom Strap Vent Cutout (Inner)"
+                x="79.80" y="70.35" width="8.40" height="1.45" rx="0.68" ry="0.68"
+                fill="#ffffff" />
+          <rect id="watch-strap-bottom-cutout-2" inkscape:label="Bottom Strap Vent Cutout (Outer)"
+                x="80.00" y="72.50" width="8.00" height="1.45" rx="0.68" ry="0.68"
+                fill="#ffffff" />
         </g>
         <g id="watch-crown" inkscape:label="Watch Crown">
           <rect id="watch-crown-nub" inkscape:label="Crown Nub (3 o'clock)"
@@ -324,11 +353,11 @@
           <line id="watch-grid-v" inkscape:label="Quadrant Divider Vertical"
                 x1="84.00" y1="46.10" x2="84.00" y2="67.30"
                 stroke="#a4cae0" stroke-width="0.24" />
-          <g id="profile-sat" inkscape:label="Metric: Sat">
-            <text id="label-sat" inkscape:label="Label: Sat"
+          <g id="metric-n2" inkscape:label="Metric: N2%">
+            <text id="label-n2" inkscape:label="Label: N2%"
                   x="79.62" y="51.10" text-anchor="middle"
-                  font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.85" font-weight="400" fill="#15151a">Sat</text>
-            <rect id="box-sat" inkscape:label="Box: Sat"
+                  font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.85" font-weight="400" fill="#15151a">N<tspan font-size="72%" dy="0.42">2</tspan><tspan dy="-0.42">%</tspan></text>
+            <rect id="box-n2" inkscape:label="Box: N2%"
                   x="75.90" y="52.00" width="7.45" height="4.05" rx="0.32" ry="0.32"
                   fill="#ffffff" stroke="#b8bcbf" stroke-width="0.25" />
           </g>
@@ -385,47 +414,47 @@
 
         <g id="tank-cells" inkscape:label="Tank Internal Data Cells">
           <rect id="tank-cells-bg" inkscape:label="White Cells Background"
-                x="102.10" y="47.40" width="10.00" height="21.80" rx="0.2"
+                x="102.10" y="46.40" width="10.00" height="21.80" rx="0.2"
                 fill="#ffffff" stroke="#8d9399" stroke-width="0.28" />
 
           <g id="tank-cell-material-volume" inkscape:label="Tank Cells: St / Al / L">
-            <line x1="106.00" y1="47.40" x2="106.00" y2="52.30" stroke="#8d9399" stroke-width="0.30" />
-            <line x1="102.10" y1="49.85" x2="106.00" y2="49.85" stroke="#8d9399" stroke-width="0.30" />
-            <line x1="102.10" y1="52.30" x2="112.10" y2="52.30" stroke="#8d9399" stroke-width="0.35" />
+            <line x1="106.00" y1="46.40" x2="106.00" y2="51.30" stroke="#8d9399" stroke-width="0.30" />
+            <line x1="102.10" y1="48.85" x2="106.00" y2="48.85" stroke="#8d9399" stroke-width="0.30" />
+            <line x1="102.10" y1="51.30" x2="112.10" y2="51.30" stroke="#8d9399" stroke-width="0.35" />
             <g id="tank-cell-st" inkscape:label="Material: St (Steel)">
-              <text id="tank-label-st" inkscape:label="Label: St" x="104.05" y="49.25" text-anchor="middle"
+              <text id="tank-label-st" inkscape:label="Label: St" x="104.05" y="48.25" text-anchor="middle"
                     font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.70" fill="#a8adb3">St</text>
             </g>
             <g id="tank-cell-al" inkscape:label="Material: Al (Aluminum)">
-              <text id="tank-label-al" inkscape:label="Label: Al" x="104.05" y="51.70" text-anchor="middle"
+              <text id="tank-label-al" inkscape:label="Label: Al" x="104.05" y="50.70" text-anchor="middle"
                     font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.70" fill="#a8adb3">Al</text>
             </g>
             <g id="tank-cell-liters" inkscape:label="Volume: L (Liters)">
-              <text id="tank-label-liters" inkscape:label="Label: L" x="109.05" y="51.15" text-anchor="middle"
+              <text id="tank-label-liters" inkscape:label="Label: L" x="109.05" y="50.15" text-anchor="middle"
                     font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="3.8" fill="#a8adb3">L</text>
             </g>
           </g>
 
           <g id="tank-cell-o2" inkscape:label="Tank Cell: O2%">
-            <line x1="102.10" y1="56.52" x2="112.10" y2="56.52" stroke="#8d9399" stroke-width="0.35" />
-            <text id="tank-label-o2" inkscape:label="Label: O2%" x="102.55" y="54.15"
+            <line x1="102.10" y1="55.52" x2="112.10" y2="55.52" stroke="#8d9399" stroke-width="0.35" />
+            <text id="tank-label-o2" inkscape:label="Label: O2%" x="102.55" y="53.15"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.80" fill="#15151a">O<tspan font-size="72%" dy="0.42">2</tspan><tspan dy="-0.42">%</tspan></text>
           </g>
 
           <g id="tank-cell-in" inkscape:label="Tank Cell: In Pressure">
-            <line x1="102.10" y1="60.75" x2="112.10" y2="60.75" stroke="#8d9399" stroke-width="0.35" />
-            <text id="tank-label-in" inkscape:label="Label: In" x="102.55" y="58.38"
+            <line x1="102.10" y1="59.75" x2="112.10" y2="59.75" stroke="#8d9399" stroke-width="0.35" />
+            <text id="tank-label-in" inkscape:label="Label: In" x="102.55" y="57.38"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.80" fill="#15151a">In</text>
           </g>
 
           <g id="tank-cell-out" inkscape:label="Tank Cell: Out Pressure">
-            <line x1="102.10" y1="64.98" x2="112.10" y2="64.98" stroke="#8d9399" stroke-width="0.35" />
-            <text id="tank-label-out" inkscape:label="Label: Out" x="102.55" y="62.60"
+            <line x1="102.10" y1="63.98" x2="112.10" y2="63.98" stroke="#8d9399" stroke-width="0.35" />
+            <text id="tank-label-out" inkscape:label="Label: Out" x="102.55" y="61.60"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.80" fill="#15151a">Out</text>
           </g>
 
           <g id="tank-cell-delta" inkscape:label="Tank Cell: Gas Used (∇)">
-            <text id="tank-label-delta" inkscape:label="Label: ∇" x="102.60" y="66.90"
+            <text id="tank-label-delta" inkscape:label="Label: ∇" x="102.60" y="65.90"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-weight="400" font-size="1.95" fill="#15151a">∇</text>
           </g>
         </g>
@@ -626,7 +655,7 @@
           </g>
         </g>
 
-        <g id="suit-wetsuit-wrap" inkscape:label="Full Wetsuit Placed" transform="translate(-28.58, -16.75)">
+        <g id="suit-wetsuit-wrap" inkscape:label="Full Wetsuit Placed" transform="translate(-28.58, -17.00)">
           <g id="suit-wetsuit" inkscape:label="Suit: Full Wetsuit">
             <path id="suit-wetsuit-silhouette" inkscape:label="Full Wetsuit Silhouette"
                   d="M 59.95 113.60 L 60.48 113.25 L 62.22 113.25 L 62.75 113.60
@@ -648,25 +677,24 @@
           </g>
         </g>
 
-        <g id="suit-shorty-wrap" inkscape:label="Shorty Placed" transform="translate(-27.44, -13.70)">
+        <g id="suit-shorty-wrap" inkscape:label="Shorty Placed" transform="translate(-27.35, -17.00)">
           <g id="suit-shorty" inkscape:label="Suit: Shorty">
             <path id="suit-shorty-silhouette" inkscape:label="Shorty Silhouette"
-                  d="M 69.35 113.55 L 69.85 113.20 L 71.55 113.20 L 72.05 113.55
-                     C 73.15 113.70 74.15 114.32 74.68 115.32
-                     L 75.16 116.58 C 75.26 116.85 75.12 117.08 74.88 117.18
-                     L 73.55 117.62 C 73.32 117.70 73.10 117.58 73.02 117.36
-                     L 72.92 117.10 L 72.92 121.65 L 73.18 124.22
-                     C 73.20 124.44 73.04 124.60 72.80 124.60
-                     L 71.38 124.60 C 71.16 124.60 71.02 124.44 71.00 124.22
-                     L 70.92 122.45 C 70.90 122.15 70.50 122.15 70.48 122.45
-                     L 70.40 124.22 C 70.38 124.44 70.24 124.60 70.02 124.60
-                     L 68.60 124.60 C 68.36 124.60 68.20 124.44 68.22 124.22
-                     L 68.48 121.65 L 68.48 117.10 L 68.38 117.36
-                     C 68.30 117.58 68.08 117.70 67.85 117.62
-                     L 66.52 117.18 C 66.28 117.08 66.14 116.85 66.24 116.58
-                     L 66.72 115.32 C 67.25 114.32 68.25 113.70 69.35 113.55 Z"
+                  d="M 69.30 113.60 L 69.83 113.25 L 71.57 113.25 L 72.10 113.60
+                     C 73.40 113.80 74.35 114.65 74.63 115.95
+                     L 75.05 118.15 C 75.10 118.40 74.94 118.62 74.68 118.68
+                     L 73.32 119.00 C 73.08 119.05 72.87 118.88 72.87 118.64
+                     L 72.87 122.95 L 73.08 126.75 C 73.10 127.02 72.92 127.20 72.62 127.20
+                     L 71.38 127.20 C 71.10 127.20 70.94 127.02 70.92 126.75
+                     L 70.85 123.55 C 70.83 123.22 70.57 123.22 70.55 123.55
+                     L 70.48 126.75 C 70.46 127.02 70.30 127.20 70.02 127.20
+                     L 68.78 127.20 C 68.48 127.20 68.30 127.02 68.32 126.75
+                     L 68.53 122.95 L 68.53 118.64 C 68.53 118.88 68.32 119.05 68.08 119.00
+                     L 66.72 118.68 C 66.46 118.62 66.30 118.40 66.35 118.15
+                     L 66.77 115.95 C 67.05 114.65 68.00 113.80 69.30 113.60 Z"
                   fill="#0a0a0c" />
-            <rect id="suit-shorty-checkbox" inkscape:label="Shorty Checkbox" x="69.40" y="116.65" width="2.60" height="2.70" rx="0.15" fill="#ffffff" />
+            <rect id="suit-shorty-checkbox" inkscape:label="Shorty Checkbox"
+                  x="69.38" y="116.95" width="2.64" height="2.68" rx="0.15" fill="#ffffff" />
           </g>
         </g>
 
@@ -717,15 +745,23 @@
 
           <g id="suit-bootie-wrap" inkscape:label="Bootie Placed" transform="translate(-27.82, -15.85)">
             <g id="suit-bootie" inkscape:label="Accessory: Bootie">
-              <path id="suit-bootie-silhouette" inkscape:label="Bootie Silhouette"
-                    d="M 86.75 123.05
-                       L 90.85 123.05
-                       L 90.15 128.75 C 90.02 130.32 89.62 131.48 88.25 131.48
-                       L 81.95 131.48 C 80.58 131.48 79.82 130.72 79.82 129.68
-                       C 79.82 128.60 80.65 127.88 81.95 127.78
-                       L 84.18 127.58 C 85.10 127.48 85.55 126.92 85.82 125.92 Z"
+              <path id="suit-bootie-silhouette" inkscape:label="Wetsuit Bootie Silhouette"
+                    d="M 86.10 123.40
+                       L 89.95 123.75 C 90.20 123.78 90.30 123.95 90.28 124.20
+                       L 90.02 127.60
+                       C 90.00 128.40 90.22 129.05 90.22 129.85
+                       C 90.22 130.85 89.65 131.50 88.65 131.50
+                       L 87.30 131.50
+                       C 86.45 131.50 86.15 131.22 85.45 131.22
+                       C 84.75 131.22 84.45 131.50 83.60 131.50
+                       L 81.25 131.50
+                       C 80.35 131.50 79.95 130.98 80.02 130.22
+                       C 80.12 129.15 81.00 128.52 82.40 128.22
+                       L 84.35 127.72 C 85.15 127.48 85.55 126.92 85.68 126.02
+                       L 85.90 123.68 C 85.92 123.48 86.00 123.39 86.10 123.40 Z"
                     fill="#0a0a0c" />
-              <rect id="suit-bootie-checkbox" inkscape:label="Bootie Checkbox" x="86.25" y="127.05" width="2.75" height="2.75" rx="0.15" fill="#ffffff" />
+              <rect id="suit-bootie-checkbox" inkscape:label="Bootie Checkbox"
+                    x="86.45" y="126.95" width="2.55" height="2.55" rx="0.15" fill="#ffffff" />
             </g>
           </g>
         </g>
@@ -1018,7 +1054,7 @@
       </g>
     </g>
 
-    <g id="footer-section" inkscape:label="Buddies / Notes, Sign/Stamp &amp; Credits">
+    <g id="footer-section" inkscape:label="Buddies / Notes &amp; Sign/Stamp">
       <g id="field-buddies-notes" inkscape:label="Field: Buddies / Notes">
         <text id="label-buddies-notes" inkscape:label="Label: Buddies / Notes"
               x="14.8" y="141.4"
@@ -1076,15 +1112,16 @@
         </g>
       </g>
 
-      <g id="credits-text" inkscape:label="Creative Commons Credits Text">
-        <text id="credit-author" inkscape:label="Credit: Diver Doug" transform="translate(4.8, 174.8) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.85" font-weight="400" fill="#15151a">Diver Doug</text>
-        <text id="credit-license" inkscape:label="Credit: Creative Commons" transform="translate(7.1, 174.8) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.85" font-weight="400" fill="#15151a">Creative Commons</text>
-        <text id="credit-version" inkscape:label="Credit: V2.2 2026" transform="translate(9.4, 174.8) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.85" font-weight="400" fill="#15151a">V2.2 2026</text>
-      </g>
+    </g>
+
+    <g id="credits-text" inkscape:label="Creative Commons Credits Text">
+      <text id="credit-author" inkscape:label="Credit: Doug Aberdeen" transform="translate(4.3, 115.4) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.80" font-weight="400" fill="#15151a">Doug Aberdeen</text>
+      <text id="credit-license" inkscape:label="Credit: Creative Commons" transform="translate(6.6, 115.4) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.80" font-weight="400" fill="#15151a">Creative Commons</text>
+      <text id="credit-version" inkscape:label="Credit: V2.3 2026" transform="translate(8.9, 115.4) rotate(-90)" x="0" y="0" text-anchor="start" font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="1.80" font-weight="400" fill="#15151a">V2.3 2026</text>
     </g>
 
     <g id="cc-by-nc-badge" inkscape:label="Creative Commons BY-NC Badge">
-      <g id="cc-badge-inner" inkscape:label="CC BY-NC Badge (Rotated -90°)" transform="translate(10.3, 165.8) rotate(-90)">
+      <g id="cc-badge-inner" inkscape:label="CC BY-NC Badge (Rotated -90°)" transform="translate(10.0, 115.4) rotate(-90)">
         <rect id="cc-badge-bg" inkscape:label="Badge Gray Background" x="0" y="0" width="10.9" height="2.4" rx="0.38" ry="0.38" fill="#b5b8bc" />
         <path id="cc-badge-bottom-bar" inkscape:label="Badge Black Label Strip" d="M 0 1.68 L 10.9 1.68 L 10.9 2.02 C 10.9 2.23 10.73 2.40 10.52 2.40 L 0.38 2.40 C 0.17 2.40 0 2.23 0 2.02 Z" fill="#111113" />
 
@@ -1125,6 +1162,45 @@
   <use id="dive-sheet-clone"
        inkscape:label="Dive Sheet (Right Copy Clone)"
        xlink:href="#dive-sheet-master"
+       x="118"
+       y="0" />
+
+  <g id="notes-sheet-master"
+     inkscape:label="Notes Sheet Back (Master)"
+     transform="translate(61, 220)">
+    <text id="notes-page-title" inkscape:label="Title: Notes:"
+          x="4.8" y="10.8"
+          font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="3.2" font-weight="400" fill="#8d9399">Notes:</text>
+    <g id="notes-ruled-lines" inkscape:label="Ruled Lines (7.0mm Pitch, 23 Lines)">
+      <line id="notes-line-01" inkscape:label="Notes Line 1"  x1="4.8" y1="17.8"  x2="103.2" y2="17.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-02" inkscape:label="Notes Line 2"  x1="4.8" y1="24.8"  x2="103.2" y2="24.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-03" inkscape:label="Notes Line 3"  x1="4.8" y1="31.8"  x2="103.2" y2="31.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-04" inkscape:label="Notes Line 4"  x1="4.8" y1="38.8"  x2="103.2" y2="38.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-05" inkscape:label="Notes Line 5"  x1="4.8" y1="45.8"  x2="103.2" y2="45.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-06" inkscape:label="Notes Line 6"  x1="4.8" y1="52.8"  x2="103.2" y2="52.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-07" inkscape:label="Notes Line 7"  x1="4.8" y1="59.8"  x2="103.2" y2="59.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-08" inkscape:label="Notes Line 8"  x1="4.8" y1="66.8"  x2="103.2" y2="66.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-09" inkscape:label="Notes Line 9"  x1="4.8" y1="73.8"  x2="103.2" y2="73.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-10" inkscape:label="Notes Line 10" x1="4.8" y1="80.8"  x2="103.2" y2="80.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-11" inkscape:label="Notes Line 11" x1="4.8" y1="87.8"  x2="103.2" y2="87.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-12" inkscape:label="Notes Line 12" x1="4.8" y1="94.8"  x2="103.2" y2="94.8"  stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-13" inkscape:label="Notes Line 13" x1="4.8" y1="101.8" x2="103.2" y2="101.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-14" inkscape:label="Notes Line 14" x1="4.8" y1="108.8" x2="103.2" y2="108.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-15" inkscape:label="Notes Line 15" x1="4.8" y1="115.8" x2="103.2" y2="115.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-16" inkscape:label="Notes Line 16" x1="4.8" y1="122.8" x2="103.2" y2="122.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-17" inkscape:label="Notes Line 17" x1="4.8" y1="129.8" x2="103.2" y2="129.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-18" inkscape:label="Notes Line 18" x1="4.8" y1="136.8" x2="103.2" y2="136.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-19" inkscape:label="Notes Line 19" x1="4.8" y1="143.8" x2="103.2" y2="143.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-20" inkscape:label="Notes Line 20" x1="4.8" y1="150.8" x2="103.2" y2="150.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-21" inkscape:label="Notes Line 21" x1="4.8" y1="157.8" x2="103.2" y2="157.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-22" inkscape:label="Notes Line 22" x1="4.8" y1="164.8" x2="103.2" y2="164.8" stroke="#cfd3d7" stroke-width="0.24" />
+      <line id="notes-line-23" inkscape:label="Notes Line 23" x1="4.8" y1="171.8" x2="103.2" y2="171.8" stroke="#cfd3d7" stroke-width="0.24" />
+    </g>
+  </g>
+
+  <use id="notes-sheet-clone"
+       inkscape:label="Notes Sheet Back (Right Copy Clone)"
+       xlink:href="#notes-sheet-master"
        x="118"
        y="0" />
 </svg>
