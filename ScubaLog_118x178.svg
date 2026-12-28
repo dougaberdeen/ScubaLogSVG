@@ -208,18 +208,18 @@
         <g id="profile-top-metrics" inkscape:label="Surface Metrics (SI &amp; A-tmp)">
           <g id="metric-si" inkscape:label="Metric: SI">
             <text id="label-si" inkscape:label="Label: SI"
-                  x="23.4" y="41.8" text-anchor="middle"
+                  x="22.8" y="41.8" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.6" font-weight="400" fill="#15151a">SI</text>
             <rect id="box-si" inkscape:label="Box: SI"
-                  x="16.6" y="42.7" width="13.6" height="5.4" rx="0.3" ry="0.3"
+                  x="18.3" y="42.7" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
           </g>
           <g id="metric-a-tmp" inkscape:label="Metric: A-tmp">
             <text id="label-a-tmp" inkscape:label="Label: A-tmp"
-                  x="59.6" y="41.8" text-anchor="middle"
+                  x="59.8" y="41.8" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.6" font-weight="400" fill="#15151a">A-tmp</text>
             <rect id="box-a-tmp" inkscape:label="Box: A-tmp"
-                  x="52.8" y="42.7" width="13.6" height="5.4" rx="0.3" ry="0.3"
+                  x="55.3" y="42.7" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
           </g>
         </g>
@@ -236,28 +236,28 @@
         <g id="profile-fields" inkscape:label="Dive Profile Data Fields">
           <g id="profile-s-tmp" inkscape:label="Profile: S-tmp">
             <rect id="box-s-tmp" inkscape:label="Box: S-tmp"
-                  x="16.8" y="52.4" width="12.6" height="5.4" rx="0.3" ry="0.3"
+                  x="18.3" y="52.8" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
             <text id="label-s-tmp" inkscape:label="Label: S-tmp"
-                  x="23.1" y="60.1" text-anchor="middle"
+                  x="22.8" y="60.5" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.55" font-weight="400" fill="#15151a">S-tmp</text>
           </g>
 
           <g id="profile-max-m" inkscape:label="Profile: Max m">
             <rect id="box-max-m" inkscape:label="Box: Max m"
-                  x="16.8" y="62.2" width="12.6" height="5.4" rx="0.3" ry="0.3"
+                  x="18.3" y="65.2" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
             <text id="label-max-m" inkscape:label="Label: Max m"
-                  x="23.1" y="70.0" text-anchor="middle"
+                  x="22.8" y="73.0" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.55" font-weight="400" fill="#15151a">Max m</text>
           </g>
 
           <g id="profile-b-tmp" inkscape:label="Profile: B-tmp">
             <text id="label-b-tmp" inkscape:label="Label: B-tmp"
-                  x="40.0" y="61.2" text-anchor="middle"
+                  x="40.0" y="61.4" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.55" font-weight="400" fill="#15151a">B-tmp</text>
             <rect id="box-b-tmp" inkscape:label="Box: B-tmp"
-                  x="33.4" y="62.2" width="13.2" height="5.6" rx="0.3" ry="0.3"
+                  x="35.5" y="62.4" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
           </g>
 
@@ -272,10 +272,10 @@
 
           <g id="profile-avg-m" inkscape:label="Profile: Avg.m">
             <rect id="box-avg-m" inkscape:label="Box: Avg.m"
-                  x="54.2" y="63.4" width="12.2" height="5.6" rx="0.3" ry="0.3"
+                  x="56.2" y="62.0" width="9.0" height="5.4" rx="0.3" ry="0.3"
                   fill="none" stroke="#b8bcbf" stroke-width="0.28" />
             <text id="label-avg-m" inkscape:label="Label: Avg.m"
-                  x="60.3" y="71.4" text-anchor="middle"
+                  x="60.7" y="69.7" text-anchor="middle"
                   font-family="Arial Rounded MT Bold, Google Sans, sans-serif" font-size="2.55" font-weight="400" fill="#15151a">Avg.m</text>
           </g>
         </g>
