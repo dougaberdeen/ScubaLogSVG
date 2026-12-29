@@ -2,7 +2,7 @@
 
 **Open-source, 100% pure-vector, double-sided scuba diving log sheet (`118mm × 178mm`, Filofax 6-hole) arranged 2-up on A4 Landscape (front dive log + back faintly ruled notes) for easy home printing and Inkscape customization.**
 
-Current version: **V2.3 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
+Current version: **V2.4 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
 
 > [!NOTE]
 > This `README.md` is intentionally written to serve two audiences:
@@ -13,13 +13,13 @@ Current version: **V2.3 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
 
 ## Notes for Humans
 
-Some of us still like to hand-write our dive logs. It's a tactile way to record the memory right after the event, and paper logs will hopefully survive propriety dive log systems and custom spreadsheets. I have consciously provided the .svg source and this README.md which will also act as a SKILL.md for agents to help you customize your own sheets.
+Some of us still like to hand-write our dive logs. It's a tactile way to record the memory right after the event, and paper logs will hopefully survive proprietary dive log systems and custom spreadsheets. I have consciously provided the .svg source and this README.md which will also act as a SKILL.md for agents to help you customize your own sheets.
 
 The .SVG here could also be the basis for a hybrid digital/paper system by automatically filling in the boxes and printing pre-filled as much as possible.
 
-Printing is designed for double-sided, flipping on the long-edge. Print at 100% scale, not "Print to fit". The cut lines at the left and top might not be printed, but it saves you cutting on that side anyway.
+Printing is designed for double-sided, flipping on the long-edge. Print at 100% scale, not "Print to fit". The cut lines at the left and top might not be printed, but it saves you cutting on that side anyway. I use a 6-hole punch with classic 19-19-51-19-19 Filofax style spacing.
 
-I have created these for recreational divers, assuming we're all using computers these days, but again, it should be easy to customize, particularly with AI.
+I have created these for recreational divers, assuming we're all using computers these days, but again, it should be easy to customize, particularly with AI. Creating this dive log was a joint effort between me and Antigravity, using Inkscape as well.
 
 ### Definitions
 
@@ -27,7 +27,8 @@ Most of the boxes are hopefully self-explanatory, but here are some of the ones 
 
   * Center: this is meant to be the dive shop / club / resort / boat you did your diving with.
   * SI: Surface interval
-  * A-tmp: Air temperature
+  * A-tmp: Air temperature (also S-tmp for Surface and B-tmp for bottom).
+  * SS: Confirm that safety-stop was done.
   * N<sub>2</sub>%: Some measure of overall nitrogen loading / saturation. Different computers give different readings. 
   * CNS-O<sub>2</sub>%: A more common measure of O<sub>2</sub> loading used for Nitrox dives.
   * RMV: Respiratory Minute Volume = delta_bar * tank_volume_L / dive_minutes / (avg_m / 10 + 1). A rough RMV that gives an average depth-adjusted air consumption rate. I like this to correlate how comfortable I was on the dive.
@@ -49,21 +50,21 @@ Every `.svg` and `.pdf` currently in this repository:
 ## Printing, Cutting & Hole-Punching
 
 1. Print **`ScubaLog_118x178.pdf`** on **A4 Landscape (`297mm × 210mm`)** at **100% scale** (*Actual Size* / *No Scaling* — do not fit to page).
-2. **Double-sided (duplex) printing:** Enable **Two-Sided / Duplex** with **Flip on Short Edge**.
+2. **Double-sided (duplex) printing:** Enable **Two-Sided / Duplex** with **Flip on Long Edge** (the default on most printers).
    - **Page 1 (Front — Dive Log):** both `118mm × 178mm` sheets sit flush to the **top-left** (`x = 0..236mm`, `y = 0..178mm`).
-   - **Page 2 (Back — Extended Notes):** both ruled notes sheets sit flush to the **top-right** (`x = 61..297mm`, `y = 0..178mm`), mirroring Page 1 horizontally (`x_back = 297 - x_front`, `y_back = y_front`) so flipping on the short edge lines both cut-outs and their binder-hole margins right up.
+   - **Page 2 (Back — Extended Notes):** both ruled notes sheets sit flush to the **bottom-left** (`x = 0..236mm`, `y = 32..210mm`), rotated **`180°`** (`x_back = x_front`, `y_back = 210 - y_front`). When flipped on the long edge, each back page lines up behind its matching front sheet — and when you turn a cut sheet inside a 6-ring binder, **`"Notes:"` sits right-side-up at the top-left** with the hole-punch margin on the **right edge**.
    - *(Want single-sided dive logs only? Print **Page 1 only**.)*
 3. **Cut from Page 1 only.** Page 2 intentionally omits cut outlines and hole circles so small duplex printer drift (`±1–2mm`) never leaves stray marks along the edges. Only **3 straight cuts** are required:
    - Right outer edge: **`x = 236mm`**
    - Bottom outer edge: **`y = 178mm`**
    - Center split seam: **`x = 118mm`**
-4. **Punch from Page 1 only.** Punch 6 Filofax-spaced binder holes aligned to the gray dotted circles along the left edge (`cx = 6mm`, `Ø 5.9mm`, spacing **`19mm – 19mm – 51mm – 19mm – 19mm`**, centers at **`y = 32.5, 51.5, 70.5, 121.5, 140.5, 159.5 mm`** — shifted `7mm` lower for real-world ring binder fit). On the back Notes page, the matching hole-punch margin automatically lands on the **right edge**, staying `5.85mm` clear of all ruled lines.
+4. **Punch from Page 1 only.** Punch 6 Filofax-spaced binder holes aligned to the gray dotted circles along the left edge (**`cx = 8mm`**, `Ø 5.9mm`, spacing **`19mm – 19mm – 51mm – 19mm – 19mm`**, centers at **`y = 31.5, 50.5, 69.5, 120.5, 139.5, 158.5 mm`**). On the back Notes page, the matching hole-punch margin automatically lands on the **right edge** when reading, staying **`3.85mm`** clear of all ruled lines.
 
 ---
 
 ## License, Remixing & Contributing New Widgets
 
-This work is licensed under **Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)** — matching the `CC BY-NC` badge printed in the left margin of every front sheet (between the two center binder holes, below the GitHub QR code).
+This work is licensed under **Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)** — matching the `CC BY-NC` badge printed in the left margin of every front sheet (centered between the two middle binder holes, beside `Doug Aberdeen` and `V2.4 2026`).
 
 **You are warmly encouraged to remix, adapt, translate, and mash up these sheets!** Want imperial units (`ft`/`psi`/`°F`), a different page size (A5, Personal, Half-Letter), localized labels, extra checklist entries, or a custom dive-shop header? Fork the SVG, tweak it in Inkscape (or with an agent using the SKILL spec below), keep attribution to **Doug Aberdeen**, and keep derivatives non-commercial.
 
@@ -89,7 +90,7 @@ If you design a **whole new reusable SVG widget** that fits this visual language
 - **Coordinate system**: `1 SVG user unit = 1 mm`.
 - **Multi-page Inkscape layout (`<inkscape:page>` inside `<sodipodi:namedview>`)**:
   - **Page 1 (`#page-front`)**: `x="0" y="0" width="297" height="210"` — Front (Dive Log), sheets flush top-left (`x = 0..236 mm`, `y = 0..178 mm`).
-  - **Page 2 (`#page-back`)**: `x="0" y="220" width="297" height="210"` — Back (Notes), sheets flush top-right (`page-local x = 61..297 mm`, `y = 0..178 mm`) for **Short-Edge Flip** duplexing (`x_back = 297 - x_front`, `y_back = y_front`).
+  - **Page 2 (`#page-back`)**: `x="0" y="220" width="297" height="210"` — Back (Notes), sheets flush **bottom-left** (`page-local x = 0..236 mm`, `y = 32..210 mm`), rotated **`180°`** for **Long-Edge Flip** duplexing (`x_back = x_front`, `y_back = 210 - y_front`).
 - **Required XML namespaces**:
   - `xmlns="http://www.w3.org/2000/svg"`
   - `xmlns:xlink="http://www.w3.org/1999/xlink"`
@@ -98,13 +99,13 @@ If you design a **whole new reusable SVG widget** that fits this visual language
 - **Master / Clone 2-up pattern (both pages)**:
   - **Page 1 left sheet (master)**: `<g id="dive-sheet-master" inkscape:label="Dive Sheet (Master)" transform="translate(0, 0)">` — sheet-local coordinates in `[0..118] × [0..178]`.
   - **Page 1 right sheet (live Inkscape clone)**: `<use id="dive-sheet-clone" inkscape:label="Dive Sheet (Right Copy Clone)" xlink:href="#dive-sheet-master" x="118" y="0" />`.
-  - **Page 2 left sheet (master, backs Front Right)**: `<g id="notes-sheet-master" inkscape:label="Notes Sheet Back (Master)" transform="translate(61, 220)">` — sheet-local coordinates in `[0..118] × [0..178]`.
-  - **Page 2 right sheet (live Inkscape clone, backs Front Left)**: `<use id="notes-sheet-clone" inkscape:label="Notes Sheet Back (Right Copy Clone)" xlink:href="#notes-sheet-master" x="118" y="0" />`.
+  - **Page 2 left sheet (master, backs Front Left)**: `<g id="notes-sheet-master" inkscape:label="Notes Sheet Back (Master, Long-Edge Duplex 180°)" transform="translate(118, 430) rotate(180)">` — sheet-local coordinates in `[0..118] × [0..178]`.
+  - **Page 2 right sheet (live Inkscape clone, backs Front Right)**: `<use id="notes-sheet-clone" inkscape:label="Notes Sheet Back (Right Copy Clone)" xlink:href="#notes-sheet-master" x="118" y="0" />`.
   - **Never duplicate sheet geometry manually** — edits to either master automatically propagate to both copies on that page.
 - **Content margins inside each `118 × 178 mm` sheet**:
-  - **Front sheet left hole-punch margin**: `x = 0..13.6 mm` (6 Filofax holes centered at `x = 6 mm`, `r = 2.95 mm`, `y = 32.5, 51.5, 70.5, 121.5, 140.5, 159.5 mm`). The GitHub QR code, rotated credit text, and `CC BY-NC` badge live cleanly in the `y = 82.4..115.4 mm` center gap between holes #3 and #4.
+  - **Front sheet left hole-punch margin**: `x = 0..13.6 mm` (6 Filofax holes centered at **`x = 8 mm`**, `r = 2.95 mm`, **`y = 31.5, 50.5, 69.5, 120.5, 139.5, 158.5 mm`**). Rotated credits (`Doug Aberdeen`, `V2.4 2026`) and the `1.2×` `CC BY-NC` badge sit centered between holes #3 and #4 (`baseline y = 102.6 mm`); `#repo-qr-code` sits at the bottom-left below hole #6 (`x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`).
   - **Front sheet active content column**: **`x = 14.8..114.8 mm` (`width = 100.0 mm`)**, **`y = 4.6..175.0 mm`**.
-  - **Back Notes sheet margins**: left outer margin `4.8 mm`, active ruled width `local x = 4.8..103.2 mm` (`98.4 mm`), blank **right** hole-punch margin `local x = 104.4..118.0 mm` (mirrored holes at `local cx = 112.0 mm`, `r = 2.95 mm`, leaving `5.85 mm` clearance from line ends).
+  - **Back Notes sheet margins (in unrotated sheet-local coords)**: left outer margin `4.8 mm`, active ruled width `local x = 4.8..103.2 mm` (`98.4 mm`), blank **right** hole-punch margin `local x = 104.4..118.0 mm` (punched holes at `local cx = 110.0 mm`, `r = 2.95 mm`, leaving **`3.85 mm`** clearance from line ends).
 
 ### 2. Design Principles & Hard Invariants
 
@@ -137,22 +138,22 @@ If you design a **whole new reusable SVG widget** that fits this visual language
      - Unique `<stop id="...">` elements with inline CSS `style="stop-color:#...;stop-opacity:1;"`
      - Inline `style="fill:url(#grad-...);fill-opacity:1;stroke:#1e2024;stroke-width:0.28;"` on each bar `<rect>`
    - **Whenever you move or resize `#bar-vis`, `#bar-cur`, or `#bar-swell`, you MUST update the matching `<linearGradient>`'s `x1`, `y1`, `x2`, `y2`!**
-7. **Component-specific visual standards (V2.3)**:
+7. **Component-specific visual standards (V2.4)**:
    - **Alphabetical checklists**: Keep items strictly alphabetical within each of the 3 horizontal cards (`Style`, `Features`, `Gear`). Current items:
      - `Style` (8): `Altitude`, `Boat`, `Deep`, `Fresh`, `Night`, `Salt`, `Shore`, `Training`
-     - `Features` (7): `Cave`, `Muck`, `Reef`, `Rock`, `Tower`, `Wall`, `Wreck`
-     - `Gear` (6): `Camera`, `Knife`, `Light`, `Scooter`, `Slate`, `SMB`
-   - **Header (`#header-section`)**: Outer border spans `y = 4.6..36.2 mm` (`height = 31.6 mm`, giving reliable top print margin); top-row entry boxes (`Dive#`, `Date`) and bottom-row boxes (`Time-in`, `Out`, `Duration`) are `6.12 mm` tall, and `Rep` is `4.86 mm` tall (`10%` trimmer vertically).
-   - **Dive Profile (`#dive-profile`)**: Blue contour line (`#2265ad`) + `SS` checkbox + 6 uniform **3-digit entry boxes (`9.0 × 5.4 mm`)** (`SI`, `A-tmp`, `S-tmp`, `B-tmp`, `Avg.m`, `Max m`). No `B-time` field (`B-tmp` sits in the bottom trough). **`Max m` sits visibly lower than `Avg.m`** (`3.2 mm` lower, aligned flush with the bottom depth line `y = 70.6 mm`).
+     - `Features` (8): `Cave`, `Muck`, `Pinnacle`, `Reef`, `Rock`, `Sand`, `Wall`, `Wreck`
+     - `Gear` (7): `Camera`, `Hook`, `Knife`, `Light`, `Scooter`, `Slate`, `SMB`
+   - **Header (`#header-section`)**: Outer border spans `y = 4.6..36.2 mm` (`height = 31.6 mm`, giving reliable top print margin). Top row sits inline at `center y = 10.80 mm`: `Dive#` (`10.9 × 6.12 mm`), `Date` (`22.35 × 6.12 mm`), inline `Rep` (`7.4 × 6.12 mm`), and squeezed 5-star pill (`19.8 × 4.2 mm`, star pitch `3.68 mm`). Bottom-row boxes (`Time-in`, `Out`, `Duration`) are `6.12 mm` tall.
+   - **Dive Profile (`#dive-profile`)**: Blue contour line (`#2265ad`) + `SS` checkbox + 6 uniform **3-digit entry boxes (`9.0 × 5.4 mm`)** (`SI`, `A-tmp`, `S-tmp`, `B-tmp`, `Avg.m`, `Max m`) + centered **`Buddy` box (`20.5 × 5.4 mm`)** aligned horizontally between `SI` and `A-tmp` above the dashed surface guide. No `B-time` field (`B-tmp` sits in the bottom trough). **`Max m` sits visibly lower than `Avg.m`** (`3.2 mm` lower, aligned flush with the bottom depth line `y = 70.6 mm`).
    - **Dive Watch (`#dive-watch`)**: Minimalist abstract round bezel (`r = 13.0 mm` outer, `r = 11.35 mm` white dial, smooth tapered black strap stubs each with **2 horizontal white rounded-pill vent cutouts** to reduce ink, 4 cardinal pips, single 3 o'clock crown nub, thin `#a4cae0` crosshairs). Quadrant order: **TL `N₂%`**, **TR `CNS-O₂%`**, **BL `Heart`**, **BR `RMV`**.
    - **Weather Icons (`#weather-icons`)**: All 4 cloud-based icons (`Cloudy`, `Partly Cloudy`, `Rain`, `Windy Rain`) **must share the exact same canonical `3.6 × 2.2 mm` cloud path `d` string**, scaled uniformly (`1.10×`) alongside `Sunny` and arranged on an upright regular pentagram.
    - **Condition Bars (`#conditions-bars`)**: `Vis: 0m / 10m / 20m`, `Cur: none / mod / high`, `Swell: 0m / 1.5m / 3m`.
-   - **Exposure Suits & Bootie (`#exposure-suits`)**: Drysuit, Full Wetsuit, and Shorty share aligned neck/shoulder baselines and matching torso/checkbox proportions (`2.64 × 2.68 mm`); `#suit-bootie` uses a streamlined silhouette (smooth heel, gentle arch sole, rounded low-profile toe, no chunky heel/toe plates).
+   - **Exposure Suits & Bootie (`#exposure-suits`)**: Slimmed, pocket-free Drysuit (smaller boots, exact same `18.40 mm` height `y = 96.25..114.65 mm` as Full Wetsuit), Full Wetsuit, and Shorty share aligned neck/shoulder baselines and identical `2.64 × 2.68 mm` chest checkboxes; `#suit-bootie` uses a streamlined silhouette (smooth heel, gentle arch sole, rounded low-profile toe, no chunky heel/toe plates).
    - **Rating Strips Twin Parity**: `#suit-thermal` (`H | ✓ | C`) sits horizontally directly below `#suit-thickness` (`mm`) at the **exact same size (`7.2 × 2.5 mm`, three `2.4 × 2.5 mm` cells) and horizontal baseline (`y = 107.88..110.38`)** as `#weight-rating-strip` (`L | ✓ | H`) inside the Dive Weight icon.
    - **Scuba Tank (`#gas-tank`)**: Valve/knob, `#tank-cells` (`10.00 × 21.80 mm`) positioned at `y = 46.40..68.20` with compact `St` / `Al` cells paired with a wider/shorter `L` cell, equal rows for `O₂%`, `In`, `Out`, and **inverted triangle `∇`** (do not change to `Δ`), black boot with white `Bar`.
-   - **Footer (`#footer-section`)**: `Buddies / Notes` (5 full-width lines on left) paired with a wide `58.0 × 37.6 mm` right-aligned `Sign/Stamp` box (`Buddy`, `DM`, `Instructor#`).
-   - **Left-Margin QR Code, Credits & Badge**: Keep `#repo-qr-code` (vector V2-L QR encoding `HTTPS://GITHUB.COM/DOUGABERDEEN/SCUBALOGSVG`, `y = 82.40..95.60`), `Doug Aberdeen`, `Creative Commons`, version string (currently `V2.3 2026`), and the rotated vector `CC BY-NC` badge (`baseline y = 115.4 mm`) grouped cleanly between holes #3 (`y = 70.5 mm`) and #4 (`y = 121.5 mm`).
-   - **Back Notes Page (`#notes-sheet-master` / `#notes-sheet-clone`)**: Positioned flush top-right on Page 2 (`x = 61..297 mm`, `y = 0..178 mm`) for Short-Edge Flip duplexing. Clean & open layout with gray `"Notes:"` header (`#8d9399`, `3.2 mm`) + **23 faint gray horizontal lines** (`#cfd3d7`, `0.24 mm`) at **`7.0 mm` pitch** (`y = 17.8..171.8 mm`, `local x = 4.8..103.2 mm`). No cut outlines or hole circles on Page 2.
+   - **Footer (`#footer-section`)**: Light-gray (`#8d9399`) **`Notes / Stamp / Stickers`** label + 5 writing lines (Lines 1–3 full width `x = 14.8..114.8 mm`; Lines 4–5 `x = 14.8..54.2 mm` wrapping cleanly left of the sign box) paired with a compact bottom-right **`Sign / Verify`** box (`58.0 × 12.5 mm`, `y = 162.5..175.0 mm`, `0.36 mm` `#8d9399` border, `Buddy`, `DM`, `Instructor#`).
+   - **Left-Margin Credits, Badge & QR Code**: Keep `Doug Aberdeen`, version string (currently `V2.4 2026`, no separate `"Creative Commons"` text line), and the `1.2×` rotated vector `CC BY-NC` badge (`baseline y = 102.6 mm`) centered between holes #3 (`y = 69.5 mm`) and #4 (`y = 120.5 mm`). Keep `#repo-qr-code` (vector V2-L QR encoding `HTTPS://GITHUB.COM/DOUGABERDEEN/SCUBALOGSVG`, `transform="translate(1.00, 80.80)"`, modules at `x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`) below hole #6 (`y = 158.5 mm`).
+   - **Back Notes Page (`#notes-sheet-master` / `#notes-sheet-clone`)**: Positioned flush **bottom-left** on Page 2 (`x = 0..236 mm`, `y = 32..210 mm`), rotated **`180°`** (`translate(118, 430) rotate(180)`) for **Long-Edge Flip** duplexing. Clean & open layout with gray `"Notes:"` header (`#8d9399`, `3.2 mm`) + **23 faint gray horizontal lines** (`#cfd3d7`, `0.24 mm`) at **`7.0 mm` pitch** (`local y = 17.8..171.8 mm`, `local x = 4.8..103.2 mm`), staying `3.85 mm` clear of punched holes. No cut outlines or hole circles on Page 2.
 
 ### 3. Color Palette Tokens
 
@@ -161,7 +162,7 @@ If you design a **whole new reusable SVG widget** that fits this visual language
 | Primary text | `#15151a` | All labels, titles, ticks, credits |
 | Solid silhouettes | `#0a0a0c` | Dive watch, scuba tank, weight, exposure suits |
 | Weather cloud stroke | `#1a1a1f` | Weather icon outlines (`~0.28 mm` rendered) |
-| Heavy card borders | `#969da2` / `#8d9399` | Header outer border (`#969da2`), Sign/Stamp & tank/weight internal dividers and back-page `"Notes:"` title (`#8d9399`) |
+| Heavy card borders | `#969da2` / `#8d9399` | Header outer border (`#969da2`), `Sign / Verify` thin `0.36 mm` border, tank/weight internal dividers, `"Notes / Stamp / Stickers"` label, and back-page `"Notes:"` title (`#8d9399`) |
 | Input boxes & inner rules | `#b8bcbf` | Fill-in rectangles, writing lines, band frames, section dividers |
 | Back-page ruled lines | `#cfd3d7` | 23 faint horizontal `7.0 mm`-pitch lines on Page 2 (`0.24 mm` stroke) |
 | Light-blue accents | `#a4cae0` | Checklist card borders & titles, watch dial crosshairs |
@@ -192,12 +193,12 @@ svg#svg-scuba-dive-log (297mm × 210mm, viewBox="0 0 297 210")
 ├── g#dive-sheet-master                  "Dive Sheet (Master)" [translate(0, 0)]
 │   ├── g#page-guides                    "Page Cut Outline & Binder Holes"
 │   │   ├── path#sheet-cut-outline       (118×178mm phase-aligned dotted path)
-│   │   └── g#filofax-binder-holes       (#filofax-hole-1..6, y=32.5..159.5mm)
+│   │   └── g#filofax-binder-holes       (#filofax-hole-1..6, cx=8mm, y=31.5..158.5mm)
 │   ├── g#header-section                 "Header Box" [y=4.6..36.2]
-│   │   ├── g#header-star-rating         (5-star pill)
-│   │   ├── g#field-dive-number          (Dive# + 6.12mm-tall box)
-│   │   ├── g#field-date                 (Date + 6.12mm-tall box)
-│   │   ├── g#field-rep                  (Rep + 4.86mm-tall box)
+│   │   ├── g#header-star-rating         (5-star pill, 19.8mm wide, inline)
+│   │   ├── g#field-dive-number          (Dive# + 10.9×6.12mm box)
+│   │   ├── g#field-date                 (Date + 22.35×6.12mm box)
+│   │   ├── g#field-rep                  (Rep + 7.4×6.12mm inline box)
 │   │   ├── g#field-region               (Region + line)
 │   │   ├── g#field-center               (Center + line)
 │   │   ├── g#field-site                 (Site + line)
@@ -205,28 +206,28 @@ svg#svg-scuba-dive-log (297mm × 210mm, viewBox="0 0 297 210")
 │   │   ├── g#field-out                  (Out + 6.12mm-tall box)
 │   │   └── g#field-duration             (Duration + 6.12mm-tall box)
 │   ├── g#instrument-row                 "Instrument Dashboard Row" [y=38.6..74.8]
-│   │   ├── g#dive-profile               (SI, A-tmp, S-tmp, B-tmp, SS, Avg.m, Max m)
+│   │   ├── g#dive-profile               (SI, Buddy, A-tmp, S-tmp, B-tmp, SS, Avg.m, Max m)
 │   │   ├── g#dive-watch                 (Abstract watch, vented straps: N2%, CNS-O2%, Heart, RMV)
 │   │   └── g#gas-tank                   (Valve, St/Al/L, O2%, In, Out, ∇, Bar boot)
 │   ├── g#environment-band               "Environment Band" [y=76.6..92.4]
 │   │   ├── g#conditions-bars            (Vis 0/10/20m, Cur, Swell)
 │   │   └── g#weather-icons              (5 icons, canonical cloud, 1.10× pentagram)
 │   ├── g#exposure-and-weight-band       "Exposure Suits & Weight" [y=94.2..117.4]
-│   │   ├── g#exposure-suits             (Neck-aligned Drysuit/Wetsuit/Shorty, Hood, Glove,
+│   │   ├── g#exposure-suits             (Slim Drysuit/Wetsuit/Shorty, Hood, Glove,
 │   │   │                                 streamlined Bootie, mm box, H|✓|C strip, Other box)
 │   │   └── g#dive-weight-wrap           (Weight silhouette, value box, L|✓|H, KG)
 │   ├── g#checklists-band                "Horizontal 3-Card Checklists" [y=119.4..135.4]
 │   │   ├── g#panel-style                (8 alphabetical options)
-│   │   ├── g#panel-features             (7 alphabetical options)
-│   │   └── g#panel-gear                 (6 alphabetical options)
-│   ├── g#footer-section                 "Buddies / Notes & Sign/Stamp"
-│   │   ├── g#field-buddies-notes        ("Buddies / Notes" + 5 lines)
-│   │   └── g#sign-stamp-section         (58×37.6mm box + Buddy, DM, Instructor#)
-│   ├── g#credits-text                   ("Doug Aberdeen", "Creative Commons", "V2.3 2026")
-│   ├── g#cc-by-nc-badge                 "Creative Commons BY-NC Badge" (rotated -90°)
-│   └── g#repo-qr-code                   "Repository QR Code (GitHub)" [y=82.40..95.60]
+│   │   ├── g#panel-features             (8 alphabetical options)
+│   │   └── g#panel-gear                 (7 alphabetical options)
+│   ├── g#footer-section                 "Notes / Stamp / Stickers & Sign / Verify"
+│   │   ├── g#field-notes-stamp-stickers (#8d9399 label + 3 full & 2 wrapped lines)
+│   │   └── g#sign-verify-section        (58×12.5mm, 0.36mm border, Buddy, DM, Instructor#)
+│   ├── g#credits-text                   ("Doug Aberdeen", "V2.4 2026")
+│   ├── g#cc-by-nc-badge                 "CC BY-NC Badge" (rotated -90°, 1.2×)
+│   └── g#repo-qr-code                   "Repository QR Code (GitHub)" [x=3.4..13.4, y=164.8..174.8]
 ├── use#dive-sheet-clone                 xlink:href="#dive-sheet-master" x="118" y="0"
-├── g#notes-sheet-master                 "Notes Sheet Back (Master)" [translate(61, 220)]
+├── g#notes-sheet-master                 "Notes Sheet Back (Master, Long-Edge Duplex 180°)" [translate(118, 430) rotate(180)]
 │   ├── text#notes-page-title            "Title: Notes:" (#8d9399)
 │   └── g#notes-ruled-lines              (#notes-line-01..23, 7.0mm pitch, y=17.8..171.8)
 └── use#notes-sheet-clone                xlink:href="#notes-sheet-master" x="118" y="0"
@@ -247,7 +248,7 @@ When modifying `ScubaLog_118x178.svg`, always perform these steps before committ
        --export-type=pdf \
        --export-filename=ScubaLog_118x178.pdf
      ```
-   - Verify the PDF has **2 A4 Landscape pages** and that Page 2 remains mirrored for **Short-Edge Flip** duplexing whenever margins or binder holes change (front `cx = 6, 124 mm` mirror to back `cx = 291, 173 mm`, staying clear of the ruled lines).
+   - Verify the PDF has **2 A4 Landscape pages** and that Page 2 remains aligned for **Long-Edge Flip** duplexing (`x_back = x_front`, `y_back = 210 - y_front`) whenever margins or binder holes change — front holes at `cx = 8, 126 mm` (`r = 2.95 mm`) must clear Page 2 ruled lines at `x = 14.8..113.2` and `132.8..231.2 mm` (`3.85 mm` clearance).
 4. **Visually inspect zoomed crops**: Render any modified region at 400 DPI before accepting the edit:
    ```bash
    /Applications/Inkscape.app/Contents/MacOS/inkscape \
