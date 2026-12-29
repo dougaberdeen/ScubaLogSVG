@@ -79,7 +79,7 @@ Every `.svg` and `.pdf` currently in this repository:
 
 | Format | Files | Layout on A4 Landscape | Straight Cuts (Page 1) | 6-Hole Spacing & Centers (`cy`) | Hole Center / Ø | Back Page Notes (Page 2) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Original (`118×178mm`)** | `ScubaLog_118x178*.pdf` | **2-up** (`0..236 × 0..178mm`) | **3 cuts**: `x = 118, 236mm`; `y = 178mm` | `19-19-51-19-19mm` (`30.5, 49.5, 68.5, 119.5, 138.5, 157.5mm`) | `cx = 7.0mm` · `Ø 5.9mm` | `23` lines (`7.0mm` pitch, `4.85mm` hole clearance) |
+| **Original (`118×178mm`)** | `ScubaLog_118x178*.pdf` | **2-up** (`0..236 × 0..178mm`) | **3 cuts**: `x = 118, 236mm`; `y = 178mm` | `19-19-51-19-19mm` (`30.0, 49.0, 68.0, 119.0, 138.0, 157.0mm`) | `cx = 6.5mm` · `Ø 5.9mm` | `23` lines (`7.0mm` pitch, `5.35mm` hole clearance) |
 | **A5 (`148.5×210mm`)** | `ScubaLog_A5*.pdf` | **2-up** (`0..297 × 0..210mm`) | **1 cut**: `x = 148.5mm` | `19-19-70-19-19mm` (`32.0, 51.0, 70.0, 140.0, 159.0, 178.0mm`) | `cx = 10.0mm` · `Ø 5.9mm` | `26` lines (`7.0mm` pitch, `4.55mm` hole clearance) |
 | **Personal / Bible (`95×171mm`)** | `ScubaLog_Personal*.pdf` | **3-up** (`0..285 × 0..171mm`) | **4 cuts**: `x = 95, 190, 285mm`; `y = 171mm` | `19-19-51-19-19mm` (`22.0, 41.0, 60.0, 111.0, 130.0, 149.0mm`) | `cx = 6.5mm` · `Ø 5.5mm` | `22` lines (`6.8mm` pitch, `3.75mm` hole clearance) |
 
@@ -126,9 +126,9 @@ If you design a **whole new reusable SVG widget** that fits this visual language
   - **Page 2 right sheet (live Inkscape clone, backs Front Right)**: `<use id="notes-sheet-clone" inkscape:label="Notes Sheet Back (Right Copy Clone)" xlink:href="#notes-sheet-master" x="118" y="0" />`.
   - **Never duplicate sheet geometry manually** — edits to either master automatically propagate to both copies on that page.
 - **Content margins inside each `118 × 178 mm` sheet**:
-  - **Front sheet left hole-punch margin**: `x = 0..13.6 mm` (6 Filofax holes centered at **`x = 7 mm`**, `r = 2.95 mm`, **`y = 30.5, 49.5, 68.5, 119.5, 138.5, 157.5 mm`**). Rotated credits (`Doug Aberdeen`, `V2.4 2026`) and the `1.2×` `CC BY-NC` badge sit centered between holes #3 and #4 (`baseline y = 102.6 mm`); `#repo-qr-code` sits at the bottom-left below hole #6 (`x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`).
+  - **Front sheet left hole-punch margin**: `x = 0..13.6 mm` (6 Filofax holes centered at **`x = 6.5 mm`**, `r = 2.95 mm`, **`y = 30.0, 49.0, 68.0, 119.0, 138.0, 157.0 mm`**). Rotated credits (`Doug Aberdeen`, `V2.4 2026`) and the `1.2×` `CC BY-NC` badge sit centered between holes #3 and #4 (`baseline y = 102.6 mm`); `#repo-qr-code` sits at the bottom-left below hole #6 (`x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`).
   - **Front sheet active content column**: **`x = 14.8..114.8 mm` (`width = 100.0 mm`)**, **`y = 4.6..175.0 mm`**.
-  - **Back Notes sheet margins (in unrotated sheet-local coords)**: left outer margin `4.8 mm`, active ruled width `local x = 4.8..103.2 mm` (`98.4 mm`), blank **right** hole-punch margin `local x = 104.4..118.0 mm` (punched holes at `local cx = 111.0 mm`, `r = 2.95 mm`, leaving **`4.85 mm`** clearance from line ends).
+  - **Back Notes sheet margins (in unrotated sheet-local coords)**: left outer margin `4.8 mm`, active ruled width `local x = 4.8..103.2 mm` (`98.4 mm`), blank **right** hole-punch margin `local x = 104.4..118.0 mm` (punched holes at `local cx = 111.5 mm`, `r = 2.95 mm`, leaving **`5.35 mm`** clearance from line ends).
 
 ### 2. Design Principles & Hard Invariants
 
@@ -175,8 +175,8 @@ If you design a **whole new reusable SVG widget** that fits this visual language
    - **Rating Strips Twin Parity**: `#suit-thermal` (`H | ✓ | C`) sits horizontally directly below `#suit-thickness` (`mm`) at the **exact same size (`7.2 × 2.5 mm`, three `2.4 × 2.5 mm` cells) and horizontal baseline (`y = 107.88..110.38`)** as `#weight-rating-strip` (`L | ✓ | H`) inside the Dive Weight icon.
    - **Scuba Tank (`#gas-tank`)**: Valve/knob, `#tank-cells` (`10.00 × 21.80 mm`) positioned at `y = 46.40..68.20` with compact `St` / `Al` cells paired with a wider/shorter `L` cell, equal rows for `O₂%`, `In`, `Out`, and **inverted triangle `∇`** (do not change to `Δ`), black boot with white `Bar`.
    - **Footer (`#footer-section`)**: Light-gray (`#8d9399`) **`Notes / Stamp / Stickers`** label + 5 writing lines (Lines 1–3 full width `x = 14.8..114.8 mm`; Lines 4–5 `x = 14.8..54.2 mm` wrapping cleanly left of the sign box) paired with a compact bottom-right **`Sign / Verify`** box (`58.0 × 12.5 mm`, `y = 162.5..175.0 mm`, `0.36 mm` `#8d9399` border, `Buddy`, `DM`, `Instructor#`).
-   - **Left-Margin Credits, Badge & QR Code**: Keep `Doug Aberdeen`, version string (currently `V2.4 2026`, no separate `"Creative Commons"` text line), and the `1.2×` rotated vector `CC BY-NC` badge (`baseline y = 102.6 mm`) centered between holes #3 (`y = 68.5 mm`) and #4 (`y = 119.5 mm`). Keep `#repo-qr-code` (vector V2-L QR encoding `HTTPS://GITHUB.COM/DOUGABERDEEN/SCUBALOGSVG`, `transform="translate(1.00, 80.80)"`, modules at `x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`) below hole #6 (`y = 157.5 mm`).
-   - **Back Notes Page (`#notes-sheet-master` / `#notes-sheet-clone`)**: Positioned flush **bottom-left** on Page 2 (`x = 0..236 mm`, `y = 32..210 mm`), rotated **`180°`** (`translate(118, 430) rotate(180)`) for **Long-Edge Flip** duplexing. Clean & open layout with gray `"Notes:"` header (`#8d9399`, `3.2 mm`) + **23 faint gray horizontal lines** (`#cfd3d7`, `0.24 mm`) at **`7.0 mm` pitch** (`local y = 17.8..171.8 mm`, `local x = 4.8..103.2 mm`), staying `4.85 mm` clear of punched holes. No cut outlines or hole circles on Page 2.
+   - **Left-Margin Credits, Badge & QR Code**: Keep `Doug Aberdeen`, version string (currently `V2.4 2026`, no separate `"Creative Commons"` text line), and the `1.2×` rotated vector `CC BY-NC` badge (`baseline y = 102.6 mm`) centered between holes #3 (`y = 68.0 mm`) and #4 (`y = 119.0 mm`). Keep `#repo-qr-code` (vector V2-L QR encoding `HTTPS://GITHUB.COM/DOUGABERDEEN/SCUBALOGSVG`, `transform="translate(1.00, 80.80)"`, modules at `x = 3.40..13.40 mm`, `y = 164.80..174.80 mm`) below hole #6 (`y = 157.0 mm`).
+   - **Back Notes Page (`#notes-sheet-master` / `#notes-sheet-clone`)**: Positioned flush **bottom-left** on Page 2 (`x = 0..236 mm`, `y = 32..210 mm`), rotated **`180°`** (`translate(118, 430) rotate(180)`) for **Long-Edge Flip** duplexing. Clean & open layout with gray `"Notes:"` header (`#8d9399`, `3.2 mm`) + **23 faint gray horizontal lines** (`#cfd3d7`, `0.24 mm`) at **`7.0 mm` pitch** (`local y = 17.8..171.8 mm`, `local x = 4.8..103.2 mm`), staying `5.35 mm` clear of punched holes. No cut outlines or hole circles on Page 2.
 
 ### 3. Color Palette Tokens
 
@@ -216,7 +216,7 @@ svg#svg-scuba-dive-log (297mm × 210mm, viewBox="0 0 297 210")
 ├── g#dive-sheet-master                  "Dive Sheet (Master)" [translate(0, 0)]
 │   ├── g#page-guides                    "Page Cut Outline & Binder Holes"
 │   │   ├── path#sheet-cut-outline       (118×178mm phase-aligned dotted path)
-│   │   └── g#filofax-binder-holes       (#filofax-hole-1..6, cx=7mm, y=30.5..157.5mm)
+│   │   └── g#filofax-binder-holes       (#filofax-hole-1..6, cx=6.5mm, y=30.0..157.0mm)
 │   ├── g#header-section                 "Header Box" [y=4.6..36.2]
 │   │   ├── g#header-star-rating         (5-star pill, 19.8mm wide, inline)
 │   │   ├── g#field-dive-number          (Dive# + 10.9×6.12mm box)
@@ -271,7 +271,7 @@ When modifying `ScubaLog_118x178.svg` (always the starting point before regenera
        --export-type=pdf \
        --export-filename=ScubaLog_118x178.pdf
      ```
-   - Verify the PDF has **2 A4 Landscape pages** and that Page 2 remains aligned for **Long-Edge Flip** duplexing (`x_back = x_front`, `y_back = 210 - y_front`) whenever margins or binder holes change — front holes at `cx = 7, 125 mm` (`r = 2.95 mm`) must clear Page 2 ruled lines at `x = 14.8..113.2` and `132.8..231.2 mm` (`4.85 mm` clearance).
+   - Verify the PDF has **2 A4 Landscape pages** and that Page 2 remains aligned for **Long-Edge Flip** duplexing (`x_back = x_front`, `y_back = 210 - y_front`) whenever margins or binder holes change — front holes at `cx = 6.5, 124.5 mm` (`r = 2.95 mm`) must clear Page 2 ruled lines at `x = 14.8..113.2` and `132.8..231.2 mm` (`5.35 mm` clearance).
 4. **Visually inspect zoomed crops**: Render any modified region at 400 DPI before accepting the edit:
    ```bash
    /Applications/Inkscape.app/Contents/MacOS/inkscape \

@@ -87,23 +87,23 @@
             fill="none" stroke="#c4c7ca" stroke-width="0.25"
             stroke-dasharray="1 1" />
       <g id="filofax-binder-holes" inkscape:label="Filofax Binder Holes (19-19-51-19-19mm)">
-        <circle id="filofax-hole-1" inkscape:label="Filofax Hole 1 (x=7mm, y=30.5mm)"
-                cx="7" cy="30.5" r="2.95"
+        <circle id="filofax-hole-1" inkscape:label="Filofax Hole 1 (x=6.5mm, y=30.0mm)"
+                cx="6.5" cy="30.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-2" inkscape:label="Filofax Hole 2 (x=7mm, y=49.5mm)"
-                cx="7" cy="49.5" r="2.95"
+        <circle id="filofax-hole-2" inkscape:label="Filofax Hole 2 (x=6.5mm, y=49.0mm)"
+                cx="6.5" cy="49.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-3" inkscape:label="Filofax Hole 3 (x=7mm, y=68.5mm)"
-                cx="7" cy="68.5" r="2.95"
+        <circle id="filofax-hole-3" inkscape:label="Filofax Hole 3 (x=6.5mm, y=68.0mm)"
+                cx="6.5" cy="68.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-4" inkscape:label="Filofax Hole 4 (x=7mm, y=119.5mm)"
-                cx="7" cy="119.5" r="2.95"
+        <circle id="filofax-hole-4" inkscape:label="Filofax Hole 4 (x=6.5mm, y=119.0mm)"
+                cx="6.5" cy="119.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-5" inkscape:label="Filofax Hole 5 (x=7mm, y=138.5mm)"
-                cx="7" cy="138.5" r="2.95"
+        <circle id="filofax-hole-5" inkscape:label="Filofax Hole 5 (x=6.5mm, y=138.0mm)"
+                cx="6.5" cy="138.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
-        <circle id="filofax-hole-6" inkscape:label="Filofax Hole 6 (x=7mm, y=157.5mm)"
-                cx="7" cy="157.5" r="2.95"
+        <circle id="filofax-hole-6" inkscape:label="Filofax Hole 6 (x=6.5mm, y=157.0mm)"
+                cx="6.5" cy="157.0" r="2.95"
                 fill="none" stroke="#aeb2b7" stroke-width="0.25" stroke-dasharray="0.85 0.65" />
       </g>
     </g>
