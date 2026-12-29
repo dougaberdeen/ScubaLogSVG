@@ -1,10 +1,12 @@
 # ScubaLogSVG
 
-**Open-source, 100% pure-vector, double-sided scuba diving log sheet (`118mm × 178mm`, Filofax 6-hole) arranged 2-up on A4 Landscape (front dive log + back faintly ruled notes) for easy home printing and Inkscape customization.**
+**Open-source, 100% pure-vector, double-sided scuba diving log sheets on A4 Landscape (front dive log + back faintly ruled notes) in three 6-hole binder sizes — Original (`118×178mm`, 2-up), A5 (`148.5×210mm`, 2-up), and Personal / Bible (`95×171mm`, 3-up) — each in Metric and US customary units, ready for home printing and Inkscape customization.**
 
 Current version: **V2.4 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
 
 > [!NOTE]
+> **`ScubaLog_118x178.svg` is the single authoritative reference** for this repository. All design, content, icon, and version changes start there; exported PDFs and any alternate-format `.svg`/`.pdf` variants are derived from it.
+>
 > This `README.md` is intentionally written to serve two audiences:
 > 1. **Divers & creators** looking to download, print, remix, or contribute new widgets.
 > 2. **AI agents & contributors** — treat the **Agent SKILL & SVG Architecture Guide** below as the authoritative specification for editing, remixing, extending, and validating `ScubaLog_118x178.svg`.
@@ -27,7 +29,7 @@ Most of the boxes are hopefully self-explanatory, but here are some of the ones 
 
   * Center: this is meant to be the dive shop / club / resort / boat you did your diving with.
   * SI: Surface interval
-  * A-tmp: Air temperature (also S-tmp for Surface and B-tmp for bottom).
+  * A°C: Air temperature (also S°C for Surface and B°C for bottom).
   * SS: Confirm that safety-stop was done.
   * N<sub>2</sub>%: Some measure of overall nitrogen loading / saturation. Different computers give different readings. 
   * CNS-O<sub>2</sub>%: A more common measure of O<sub>2</sub> loading used for Nitrox dives.
@@ -38,27 +40,42 @@ Most of the boxes are hopefully self-explanatory, but here are some of the ones 
 
 ## Direct Downloads
 
+**`ScubaLog_118x178.svg`** is the authoritative master source from which all PDFs and alternate format versions are derived. **Any new format or variant added to this repository must have direct links for both its `.svg` and `.pdf` added to the table below.**
+
 Every `.svg` and `.pdf` currently in this repository:
 
 | File | Description | Live (GitHub Pages) | Direct Raw Download | View on GitHub |
 | :--- | :--- | :--- | :--- | :--- |
-| **`ScubaLog_118x178.svg`** | Editable 2-page, 2-up A4 Landscape vector master — front dive log + back ruled notes (Inkscape-friendly, pure vector) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178.svg) |
-| **`ScubaLog_118x178.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178.pdf) |
+| **`ScubaLog_118x178.svg`** | Editable 2-page, 2-up A4 Landscape vector master — front dive log + back ruled notes, metric (Inkscape-friendly, pure vector) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178.svg) |
+| **`ScubaLog_118x178.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, metric (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178.pdf) |
+| **`ScubaLog_118x178_US.svg`** | Editable 2-page, 2-up A4 Landscape US customary units variant (`ft`/`PSI`/`°F`/`ft³`/`LB`, wetsuit thickness in `mm`) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178_US.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178_US.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178_US.svg) |
+| **`ScubaLog_118x178_US.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, US customary units (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_118x178_US.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_118x178_US.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_118x178_US.pdf) |
+| **`ScubaLog_A5.svg`** | Editable 2-page, 2-up A5 (`148.5×210mm`) on A4 Landscape — two-column sidebar layout, metric, Filofax A5 6-hole (`19-19-70-19-19mm`) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_A5.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_A5.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_A5.svg) |
+| **`ScubaLog_A5.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, A5 2-up metric (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_A5.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_A5.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_A5.pdf) |
+| **`ScubaLog_A5_US.svg`** | Editable 2-page, 2-up A5 (`148.5×210mm`) on A4 Landscape — US customary units (`ft`/`PSI`/`°F`/`ft³`/`LB`, wetsuit thickness in `mm`) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_A5_US.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_A5_US.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_A5_US.svg) |
+| **`ScubaLog_A5_US.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, A5 2-up US customary units (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_A5_US.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_A5_US.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_A5_US.pdf) |
+| **`ScubaLog_Personal.svg`** | Editable 2-page, 3-up Personal / Bible (`95×171mm`) on A4 Landscape — panoramic profile + hardware row layout, metric, Filofax Personal 6-hole (`19-19-51-19-19mm`) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_Personal.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_Personal.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_Personal.svg) |
+| **`ScubaLog_Personal.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, Personal / Bible 3-up metric (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_Personal.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_Personal.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_Personal.pdf) |
+| **`ScubaLog_Personal_US.svg`** | Editable 2-page, 3-up Personal / Bible (`95×171mm`) on A4 Landscape — US customary units (`ft`/`PSI`/`°F`/`ft³`/`LB`, wetsuit thickness in `mm`) | [Open SVG](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_Personal_US.svg) | [Download SVG](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_Personal_US.svg) | [View SVG](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_Personal_US.svg) |
+| **`ScubaLog_Personal_US.pdf`** | Ready-to-print 2-page A4 Landscape duplex PDF, Personal / Bible 3-up US customary units (exported from Inkscape 1.4.4) | [Open PDF](https://dougaberdeen.net/ScubaLogSVG/ScubaLog_Personal_US.pdf) | [Download PDF](https://raw.githubusercontent.com/dougaberdeen/ScubaLogSVG/main/ScubaLog_Personal_US.pdf) | [View PDF](https://github.com/dougaberdeen/ScubaLogSVG/blob/main/ScubaLog_Personal_US.pdf) |
 
 ---
 
 ## Printing, Cutting & Hole-Punching
 
-1. Print **`ScubaLog_118x178.pdf`** on **A4 Landscape (`297mm × 210mm`)** at **100% scale** (*Actual Size* / *No Scaling* — do not fit to page).
+1. Print the `.pdf` for your binder size and unit system on **A4 Landscape (`297mm × 210mm`)** at **100% scale** (*Actual Size* / *No Scaling* — do not fit to page).
 2. **Double-sided (duplex) printing:** Enable **Two-Sided / Duplex** with **Flip on Long Edge** (the default on most printers).
-   - **Page 1 (Front — Dive Log):** both `118mm × 178mm` sheets sit flush to the **top-left** (`x = 0..236mm`, `y = 0..178mm`).
-   - **Page 2 (Back — Extended Notes):** both ruled notes sheets sit flush to the **bottom-left** (`x = 0..236mm`, `y = 32..210mm`), rotated **`180°`** (`x_back = x_front`, `y_back = 210 - y_front`). When flipped on the long edge, each back page lines up behind its matching front sheet — and when you turn a cut sheet inside a 6-ring binder, **`"Notes:"` sits right-side-up at the top-left** with the hole-punch margin on the **right edge**.
+   - **Page 1 (Front — Dive Log):** sheets sit flush to the **top-left** of the A4 page.
+   - **Page 2 (Back — Extended Notes):** ruled notes sheets sit flush to the **bottom-left**, rotated **`180°`** (`x_back = x_front`, `y_back = 210 - y_front`). When flipped on the long edge, each back page lines up behind its matching front sheet — and when you turn a cut sheet inside a 6-ring binder, **`"Notes:"` sits right-side-up at the top-left** with the hole-punch margin on the **right edge**.
    - *(Want single-sided dive logs only? Print **Page 1 only**.)*
-3. **Cut from Page 1 only.** Page 2 intentionally omits cut outlines and hole circles so small duplex printer drift (`±1–2mm`) never leaves stray marks along the edges. Only **3 straight cuts** are required:
-   - Right outer edge: **`x = 236mm`**
-   - Bottom outer edge: **`y = 178mm`**
-   - Center split seam: **`x = 118mm`**
-4. **Punch from Page 1 only.** Punch 6 Filofax-spaced binder holes aligned to the gray dotted circles along the left edge (**`cx = 8mm`**, `Ø 5.9mm`, spacing **`19mm – 19mm – 51mm – 19mm – 19mm`**, centers at **`y = 31.5, 50.5, 69.5, 120.5, 139.5, 158.5 mm`**). On the back Notes page, the matching hole-punch margin automatically lands on the **right edge** when reading, staying **`3.85mm`** clear of all ruled lines.
+3. **Cut from Page 1 only.** Page 2 intentionally omits cut outlines and hole circles so small duplex printer drift (`±1–2mm`) never leaves stray marks along the edges.
+4. **Punch from Page 1 only.** Align the 6-hole punch to the gray dotted circles along the left edge of each front sheet. On the back Notes page, the matching hole-punch margin automatically lands on the **right edge** when reading, staying well clear of all ruled lines.
+
+| Format | Files | Layout on A4 Landscape | Straight Cuts (Page 1) | 6-Hole Spacing & Centers (`cy`) | Hole Center / Ø | Back Page Notes (Page 2) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Original (`118×178mm`)** | `ScubaLog_118x178*.pdf` | **2-up** (`0..236 × 0..178mm`) | **3 cuts**: `x = 118, 236mm`; `y = 178mm` | `19-19-51-19-19mm` (`31.5, 50.5, 69.5, 120.5, 139.5, 158.5mm`) | `cx = 8.0mm` · `Ø 5.9mm` | `23` lines (`7.0mm` pitch, `3.85mm` hole clearance) |
+| **A5 (`148.5×210mm`)** | `ScubaLog_A5*.pdf` | **2-up** (`0..297 × 0..210mm`) | **1 cut**: `x = 148.5mm` | `19-19-70-19-19mm` (`32.0, 51.0, 70.0, 140.0, 159.0, 178.0mm`) | `cx = 10.0mm` · `Ø 5.9mm` | `26` lines (`7.0mm` pitch, `4.55mm` hole clearance) |
+| **Personal / Bible (`95×171mm`)** | `ScubaLog_Personal*.pdf` | **3-up** (`0..285 × 0..171mm`) | **4 cuts**: `x = 95, 190, 285mm`; `y = 171mm` | `19-19-51-19-19mm` (`22.0, 41.0, 60.0, 111.0, 130.0, 149.0mm`) | `cx = 6.5mm` · `Ø 5.5mm` | `22` lines (`6.8mm` pitch, `3.75mm` hole clearance) |
 
 ---
 
@@ -66,7 +83,7 @@ Every `.svg` and `.pdf` currently in this repository:
 
 This work is licensed under **Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)** — matching the `CC BY-NC` badge printed in the left margin of every front sheet (centered between the two middle binder holes, beside `Doug Aberdeen` and `V2.4 2026`).
 
-**You are warmly encouraged to remix, adapt, translate, and mash up these sheets!** Want imperial units (`ft`/`psi`/`°F`), a different page size (A5, Personal, Half-Letter), localized labels, extra checklist entries, or a custom dive-shop header? Fork the SVG, tweak it in Inkscape (or with an agent using the SKILL spec below), keep attribution to **Doug Aberdeen**, and keep derivatives non-commercial.
+**You are warmly encouraged to remix, adapt, translate, and mash up these sheets!** Want another page size (Half-Letter, Pocket, B6), localized labels, extra checklist entries, or a custom dive-shop header? Fork the SVG, tweak it in Inkscape (or with an agent using the SKILL spec below), keep attribution to **Doug Aberdeen**, and keep derivatives non-commercial.
 
 ### Submit Your Own Widgets!
 
@@ -74,7 +91,7 @@ If you design a **whole new reusable SVG widget** that fits this visual language
 - **Gas / Rig widgets**: CCR / rebreather loops, twinset or sidemount dual-tank blocks, stage bottles, deco-gas checklists
 - **Navigation & Planning widgets**: underwater compass bearing rose, decompression stop table, bailout / gas-turn tracker
 - **Environment & Nature widgets**: tide/moon phase indicator, water-entry wave scale, marine-life / wildlife sightings box, camera/strobe settings card
-- **Binder & Personalization widgets**: alternate dive-computer silhouettes, instructor/student training sign-off blocks, compact A5/Pocket adaptations
+- **Binder & Personalization widgets**: alternate dive-computer silhouettes, instructor/student training sign-off blocks, Half-Letter / Pocket / B6 adaptations
 
 **Please submit your design to this repository via a Pull Request or GitHub Issue!** Include a crisp vector SVG (standalone `<g id="..." inkscape:label="...">` with meaningful English labels and editable `<text>`), a rendered preview image or PDF, and a brief description of how it fits the sheet.
 
@@ -82,7 +99,7 @@ If you design a **whole new reusable SVG widget** that fits this visual language
 
 ## Agent SKILL & SVG Architecture Guide
 
-> **Instructions for future AI agents editing this repository:** Read this entire section before modifying `ScubaLog_118x178.svg`. Treat every invariant below as a hard requirement unless the user explicitly overrides it.
+> **Instructions for future AI agents editing this repository:** Read this entire section before modifying `ScubaLog_118x178.svg`. Treat every invariant below as a hard requirement unless the user explicitly overrides it. **`ScubaLog_118x178.svg` is the single authoritative reference** — always make design, content, icon, layout, and version changes in `ScubaLog_118x178.svg` first, then regenerate any alternate-format `.svg` variants and `.pdf` exports from it rather than editing derived formats in isolation.
 
 ### 1. Canvas, Units & Multi-Page 2-Up Clone Architecture
 
@@ -144,7 +161,7 @@ If you design a **whole new reusable SVG widget** that fits this visual language
      - `Features` (8): `Cave`, `Muck`, `Pinnacle`, `Reef`, `Rock`, `Sand`, `Wall`, `Wreck`
      - `Gear` (7): `Camera`, `Hook`, `Knife`, `Light`, `Scooter`, `Slate`, `SMB`
    - **Header (`#header-section`)**: Outer border spans `y = 4.6..36.2 mm` (`height = 31.6 mm`, giving reliable top print margin). Top row sits inline at `center y = 10.80 mm`: `Dive#` (`10.9 × 6.12 mm`), `Date` (`22.35 × 6.12 mm`), inline `Rep` (`7.4 × 6.12 mm`), and squeezed 5-star pill (`19.8 × 4.2 mm`, star pitch `3.68 mm`). Bottom-row boxes (`Time-in`, `Out`, `Duration`) are `6.12 mm` tall.
-   - **Dive Profile (`#dive-profile`)**: Blue contour line (`#2265ad`) + `SS` checkbox + 6 uniform **3-digit entry boxes (`9.0 × 5.4 mm`)** (`SI`, `A-tmp`, `S-tmp`, `B-tmp`, `Avg.m`, `Max m`) + centered **`Buddy` box (`20.5 × 5.4 mm`)** aligned horizontally between `SI` and `A-tmp` above the dashed surface guide. No `B-time` field (`B-tmp` sits in the bottom trough). **`Max m` sits visibly lower than `Avg.m`** (`3.2 mm` lower, aligned flush with the bottom depth line `y = 70.6 mm`).
+   - **Dive Profile (`#dive-profile`)**: Blue contour line (`#2265ad`) + `SS` checkbox + 6 uniform **3-digit entry boxes (`9.0 × 5.4 mm`)** (`SI`, `A°C`, `S°C`, `B°C`, `Avg.m`, `Max m`) + centered **`Buddy` box (`20.5 × 5.4 mm`)** aligned horizontally between `SI` and `A°C` above the dashed surface guide. No `B-time` field (`B°C` sits in the bottom trough). **`Max m` sits visibly lower than `Avg.m`** (`3.2 mm` lower, aligned flush with the bottom depth line `y = 70.6 mm`).
    - **Dive Watch (`#dive-watch`)**: Minimalist abstract round bezel (`r = 13.0 mm` outer, `r = 11.35 mm` white dial, smooth tapered black strap stubs each with **2 horizontal white rounded-pill vent cutouts** to reduce ink, 4 cardinal pips, single 3 o'clock crown nub, thin `#a4cae0` crosshairs). Quadrant order: **TL `N₂%`**, **TR `CNS-O₂%`**, **BL `Heart`**, **BR `RMV`**.
    - **Weather Icons (`#weather-icons`)**: All 4 cloud-based icons (`Cloudy`, `Partly Cloudy`, `Rain`, `Windy Rain`) **must share the exact same canonical `3.6 × 2.2 mm` cloud path `d` string**, scaled uniformly (`1.10×`) alongside `Sunny` and arranged on an upright regular pentagram.
    - **Condition Bars (`#conditions-bars`)**: `Vis: 0m / 10m / 20m`, `Cur: none / mod / high`, `Swell: 0m / 1.5m / 3m`.
@@ -206,7 +223,7 @@ svg#svg-scuba-dive-log (297mm × 210mm, viewBox="0 0 297 210")
 │   │   ├── g#field-out                  (Out + 6.12mm-tall box)
 │   │   └── g#field-duration             (Duration + 6.12mm-tall box)
 │   ├── g#instrument-row                 "Instrument Dashboard Row" [y=38.6..74.8]
-│   │   ├── g#dive-profile               (SI, Buddy, A-tmp, S-tmp, B-tmp, SS, Avg.m, Max m)
+│   │   ├── g#dive-profile               (SI, Buddy, A°C, S°C, B°C, SS, Avg.m, Max m)
 │   │   ├── g#dive-watch                 (Abstract watch, vented straps: N2%, CNS-O2%, Heart, RMV)
 │   │   └── g#gas-tank                   (Valve, St/Al/L, O2%, In, Out, ∇, Bar boot)
 │   ├── g#environment-band               "Environment Band" [y=76.6..92.4]
@@ -235,7 +252,7 @@ svg#svg-scuba-dive-log (297mm × 210mm, viewBox="0 0 297 210")
 
 ### 5. Agent Editing, Export & Verification Workflow
 
-When modifying `ScubaLog_118x178.svg`, always perform these steps before committing:
+When modifying `ScubaLog_118x178.svg` (always the starting point before regenerating any alternate-format variants or PDFs), always perform these steps before committing:
 
 1. **Preserve XML & hygiene**: Ensure valid XML, 0 duplicate `id`s, 0 `<image>` rasters, 0 missing `<g>` `inkscape:label`s or `<text>` `id`s, and 100% consistent `Arial Rounded MT Bold, Google Sans, sans-serif` font stack.
 2. **Verify checklist sorting & cloud parity**: Confirm all 3 checklist cards remain strictly alphabetical and all 4 cloud-based weather icons share the exact same canonical path `d` string.
@@ -258,3 +275,30 @@ When modifying `ScubaLog_118x178.svg`, always perform these steps before committ
    ```
    Verify zero text/border collisions, clean clearance on both the left master and right `<use>` clone, and phase-aligned dotted seam at `x = 118 mm`.
 5. **Version bump**: On milestone releases, update `#credit-version` (both `inkscape:label` and `<text>` content) before regenerating the PDF and pushing both files together.
+6. **Derived formats & README links**: Whenever you edit `ScubaLog_118x178.svg`, propagate matching updates to all 5 derived variants (`ScubaLog_118x178_US.svg`, `ScubaLog_A5.svg`, `ScubaLog_A5_US.svg`, `ScubaLog_Personal.svg`, `ScubaLog_Personal_US.svg`) and re-export all 6 PDFs. Whenever you add a **new format or variant** (`.svg` + `.pdf`), add direct download links for both files to the **Direct Downloads** table in `README.md`.
+
+### 6. Derived Formats & US Customary Unit Mapping
+
+All alternate sizes and unit variants keep the exact V2.4 iconography, font stack, native `userSpaceOnUse` gradient rules, canonical cloud path, alphabetical checklists, pure-vector guarantee, and Long-Edge Flip duplex Page 2 architecture:
+
+- **A5 (`ScubaLog_A5.svg`, `ScubaLog_A5_US.svg`) — 2-up `148.5 × 210 mm` on A4 Landscape:**
+  - Single center cut (`#sheet-cut-outline`: `M 0,0 V 210 M 148.5,0 V 210`); clone at `x="148.5"`.
+  - **Two-column asymmetric sidebar layout**: full-width Header, left column (`Dive Profile`, `Environment`, `Exposure Suits`), subtle `#f6f9fc` right instrument sidebar (`Dive Watch` over side-by-side `Tank` + `Weight`), full-width 3-card `Checklists`, enlarged `Notes / Stamp / Stickers` (`66.5 mm`, 9 lines wrapping around `Sign / Verify`).
+  - Filofax A5 6-ring holes: `cx="10.0"`, `r="2.95"`, `cy="32.0, 51.0, 70.0, 140.0, 159.0, 178.0"` (`19-19-70-19-19 mm`); `#repo-qr-code` at `translate(2.60, 105.20)`.
+  - Page 2 duplex back notes: `translate(148.5, 430) rotate(180)`, `26` lines at `7.0 mm` pitch (`u = 7.0..131.0`, `v = 22.0..197.0`, `4.55 mm` hole clearance).
+- **Personal / Bible (`ScubaLog_Personal.svg`, `ScubaLog_Personal_US.svg`) — 3-up `95 × 171 mm` on A4 Landscape:**
+  - Flush top-left `285 × 171 mm` (`#dive-sheet-master` + clones at `x="95"` and `x="190"`); phase-aligned `#sheet-cut-outline`: `M 0,0 H 95 M 0,171 H 95 M 0,0 V 171 M 95,0 V 171`.
+  - **Panoramic Profile + Hardware Row layout**: full-width Header, panoramic `Dive Profile` (`25.3 mm`), `#f6f9fc` `Hardware Row` (`32.0 mm` — expanded `Dive Watch` `r=12.1 mm`, slim proportional `11.4 mm`-wide `Tank`, `Dive Weight`), `Environment` (`13.4 mm`), `Exposure Suits` (`17.4 mm`), 3-card `Checklists` (`14.3 mm`), and a unified rounded `Notes / Stamp / Stickers` + `#f8f9fb` `Sign / Verify` card (`29.0 mm`, `#f3f5f7` header bar, `3` full-width ruled lines, dashed signature line, `Buddy`/`DM`/`Instructor#`).
+  - Filofax Personal 6-ring holes: `cx="6.5"`, `r="2.75"`, `cy="22.0, 41.0, 60.0, 111.0, 130.0, 149.0"` (`19-19-51-19-19 mm`); `#repo-qr-code` uniformly scaled `0.85×` (`translate(0.48, 86.12) scale(0.85)`).
+  - Page 2 duplex back notes: `translate(95, 430) rotate(180)` + clones at `x="95"` and `x="190"`, `22` lines at `6.8 mm` pitch (`u = 4.5..82.0`, `v = 18.5..161.3`, `3.75 mm` hole clearance).
+- **Canonical US Customary Unit Mapping** (identical across `ScubaLog_118x178_US.svg`, `ScubaLog_A5_US.svg`, and `ScubaLog_Personal_US.svg`):
+
+  | Field | Metric | US Customary |
+  | :--- | :--- | :--- |
+  | Air / Surface / Bottom Temp | `A°C`, `S°C`, `B°C` | `A°F`, `S°F`, `B°F` |
+  | Max / Avg Depth | `Max m`, `Avg.m` | `Max ft`, `Avg ft` |
+  | Tank Volume / Pressure | `L`, `Bar` | `ft³` (`<tspan>` superscript `3`), `PSI` |
+  | Visibility Bar | `0m`, `10m`, `20m` | `0ft`, `30ft`, `60ft` |
+  | Swell Bar | `0m`, `1.5m`, `3m` | `0ft`, `5ft`, `10ft` |
+  | Weight | `KG` | `LB` (`L \| ✓ \| H` rating strip unchanged) |
+  | Exposure Suit Thickness | `mm` | `mm` (kept in millimeters internationally) |
