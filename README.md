@@ -11,6 +11,30 @@ Current version: **V2.3 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
 
 ---
 
+## Notes for Humans
+
+Some of us still like to hand-write our dive logs. It's a tactile way to record the memory right after the event, and paper logs will hopefully survive propriety dive log systems and custom spreadsheets. I have consciously provided the .svg source and this README.md which will also act as a SKILL.md for agents to help you customize your own sheets.
+
+The .SVG here could also be the basis for a hybrid digital/paper system by automatically filling in the boxes and printing pre-filled as much as possible.
+
+Printing is designed for double-sided, flipping on the long-edge. Print at 100% scale, not "Print to fit". The cut lines at the left and top might not be printed, but it saves you cutting on that side anyway.
+
+I have created these for recreational divers, assuming we're all using computers these days, but again, it should be easy to customize, particularly with AI.
+
+### Definitions
+
+Most of the boxes are hopefully self-explanatory, but here are some of the ones I made up:
+
+  * Center: this is meant to be the dive shop / club / resort / boat you did your diving with.
+  * SI: Surface interval
+  * A-tmp: Air temperature
+  * N<sub>2</sub>%: Some measure of overall nitrogen loading / saturation. Different computers give different readings. 
+  * CNS-O<sub>2</sub>%: A more common measure of O<sub>2</sub> loading used for Nitrox dives.
+  * RMV: Respiratory Minute Volume = delta_bar * tank_volume_L / dive_minutes / (avg_m / 10 + 1). A rough RMV that gives an average depth-adjusted air consumption rate. I like this to correlate how comfortable I was on the dive.
+  * Heart: I use a heart rate monitor. You could change this to anything you want to track.
+  * Other (exposure suit): I use this mostly to capture under-garments or heat packs, or if I only wear a rashie.
+
+
 ## Direct Downloads
 
 Every `.svg` and `.pdf` currently in this repository:
