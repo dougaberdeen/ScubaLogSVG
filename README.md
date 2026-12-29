@@ -4,6 +4,12 @@
 
 Current version: **V2.4 2026** by **Doug Aberdeen** · License: **CC BY-NC 4.0**
 
+<p align="center">
+  <a href="ScubaLog_118x178.png">
+    <img src="ScubaLog_118x178.png" alt="ScubaLogSVG 118×178mm front dive log sheet preview" width="460" />
+  </a>
+</p>
+
 > [!NOTE]
 > **`ScubaLog_118x178.svg` is the single authoritative reference** for this repository. All design, content, icon, and version changes start there; exported PDFs and any alternate-format `.svg`/`.pdf` variants are derived from it.
 >
